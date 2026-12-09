@@ -1,0 +1,848 @@
+soc6,title,employment,n_tasks,n_reached,reach,automation_exposure,imputed_weight_share,split_inherited_weight_share,pct0_exposure_share,top1_exposure_share,exposure_status
+11-1011,Chief Executives,211850.0,49,8,0.182998,0.091379,0.0,0.0,0.671427,0.188657,tasks_reached
+11-1021,General and Operations Managers,3584420.0,17,6,0.362831,0.156708,0.0,0.0,0.555333,0.351283,tasks_reached
+11-1031,Legislators,26510.0,4,4,1.0,0.451506,1.0,0.0,1.0,0.357128,tasks_reached
+11-2011,Advertising and Promotions Managers,21100.0,30,7,0.281923,0.11884,0.589082,0.0,0.4352,0.17366,tasks_reached
+11-2021,Marketing Managers,384980.0,20,8,0.486421,0.204054,0.0,0.0,0.211226,0.17947,tasks_reached
+11-2022,Sales Managers,603710.0,17,5,0.328976,0.170982,0.0,0.0,0.501005,0.267564,tasks_reached
+11-2032,Public Relations Managers,76060.0,26,5,0.246104,0.106935,1.0,0.753896,0.56609,0.439436,tasks_reached
+11-2033,Fundraising Managers,36920.0,37,0,0.0,0.0,0.0,0.492919,0.0,0.0,no_tasks_reached
+11-3012,Administrative Services Managers,254140.0,16,5,0.435644,0.263287,0.431524,0.246801,0.105091,0.30947,tasks_reached
+11-3013,Facilities Managers,141090.0,76,7,0.103466,0.052226,0.0,0.449522,0.928278,0.168795,tasks_reached
+11-3021,Computer and Information Systems Managers,645970.0,17,8,0.456453,0.267864,0.0,0.0,0.480244,0.223909,tasks_reached
+11-3031,Financial Managers,818620.0,111,23,0.189389,0.090137,0.0,0.335325,0.427156,0.086047,tasks_reached
+11-3051,Industrial Production Managers,234380.0,111,13,0.121615,0.072781,0.069163,0.0,0.64919,0.159239,tasks_reached
+11-3061,Purchasing Managers,81240.0,18,5,0.300682,0.144296,0.0,0.0,0.896859,0.254436,tasks_reached
+11-3071,"Transportation, Storage, and Distribution Managers",213000.0,177,12,0.072413,0.039166,0.087229,0.190404,0.867011,0.145223,tasks_reached
+11-3111,Compensation and Benefits Managers,20070.0,24,5,0.161517,0.064844,0.0,0.0,0.805496,0.386422,tasks_reached
+11-3121,Human Resources Managers,215520.0,26,6,0.23721,0.090955,0.0,0.0,0.696183,0.22736,tasks_reached
+11-3131,Training and Development Managers,44960.0,12,6,0.576234,0.287819,0.0,0.0,0.711443,0.197789,tasks_reached
+11-9013,"Farmers, Ranchers, and Other Agricultural Managers",5910.0,88,3,0.030279,0.016526,0.647357,0.0,0.474983,0.474983,tasks_reached
+11-9021,Construction Managers,348330.0,25,3,0.13294,0.075089,0.0,0.0,1.0,0.354491,tasks_reached
+11-9031,"Education and Childcare Administrators, Preschool and Daycare",71620.0,17,3,0.175151,0.081001,0.0,0.0,1.0,0.477203,tasks_reached
+11-9032,"Education Administrators, Kindergarten through Secondary",319630.0,32,10,0.322811,0.12164,0.0,0.0,0.861729,0.193608,tasks_reached
+11-9033,"Education Administrators, Postsecondary",176420.0,29,9,0.388732,0.186541,0.0,0.0,0.66928,0.163625,tasks_reached
+11-9039,"Education Administrators, All Other",53330.0,23,0,0.0,0.0,0.0,1.0,0.0,0.0,no_tasks_reached
+11-9041,Architectural and Engineering Managers,210340.0,40,4,0.128247,0.055841,0.0,0.0,0.231381,0.313998,tasks_reached
+11-9051,Food Service Managers,244230.0,28,5,0.153173,0.067026,0.0,0.0,0.642668,0.289516,tasks_reached
+11-9071,Gambling Managers,4620.0,19,1,0.025624,0.01993,0.0,0.0,1.0,1.0,tasks_reached
+11-9072,"Entertainment and Recreation Managers, Except Gambling",36700.0,48,4,0.096198,0.05847,0.0,0.66334,0.843258,0.348527,tasks_reached
+11-9081,Lodging Managers,41350.0,24,8,0.360759,0.233596,0.0,0.0,0.650499,0.21542,tasks_reached
+11-9111,Medical and Health Services Managers,565840.0,18,5,0.341908,0.168494,0.0,0.0,0.438061,0.304392,tasks_reached
+11-9121,Natural Sciences Managers,100870.0,70,11,0.156824,0.063633,0.0,0.0,0.402769,0.192476,tasks_reached
+11-9131,Postmasters and Mail Superintendents,13810.0,13,3,0.274099,0.119504,0.0,0.0,0.39897,0.60103,tasks_reached
+11-9141,"Property, Real Estate, and Community Association Managers",296640.0,27,3,0.109773,0.05115,0.0,0.0,1.0,0.372839,tasks_reached
+11-9151,Social and Community Service Managers,195490.0,16,4,0.248175,0.116664,0.0,0.0,0.4345,0.430424,tasks_reached
+11-9161,Emergency Management Directors,12570.0,23,1,0.050955,0.026305,0.0,0.0,1.0,1.0,tasks_reached
+11-9171,Funeral Home Managers,13120.0,23,5,0.203828,0.1037,0.0,0.0,0.658755,0.248585,tasks_reached
+11-9179,"Personal Service Managers, All Other",10490.0,103,12,0.130694,0.066922,0.0,0.55501,0.518257,0.159763,tasks_reached
+11-9199,"Managers, All Other",630980.0,168,18,0.109319,0.056321,0.0,0.18858,0.571044,0.101061,tasks_reached
+13-1011,"Agents and Business Managers of Artists, Performers, and Athletes",14220.0,14,3,0.166746,0.062023,0.0,0.0,0.873307,0.519897,tasks_reached
+13-1021,Buyers and Purchasing Agents,13366.977278,12,2,0.228986,0.148973,0.0,0.0,1.0,0.706102,tasks_reached
+13-1022,Buyers and Purchasing Agents,127317.841015,20,5,0.244044,0.121168,0.0,0.0,0.357522,0.31342,tasks_reached
+13-1023,Buyers and Purchasing Agents,346215.181707,19,7,0.375708,0.202698,0.0,0.0,0.314258,0.19849,tasks_reached
+13-1031,"Claims Adjusters, Examiners, and Investigators",305020.0,57,1,0.018908,0.007454,1.0,0.0,0.0,1.0,tasks_reached
+13-1032,"Insurance Appraisers, Auto Damage",7790.0,7,1,0.159176,0.117304,0.0,0.0,1.0,1.0,tasks_reached
+13-1041,Compliance Officers,397770.0,183,26,0.162328,0.079086,0.034989,0.141169,0.66283,0.06933,tasks_reached
+13-1051,Cost Estimators,219530.0,14,4,0.284212,0.131583,0.0,0.0,1.0,0.38134,tasks_reached
+13-1071,Human Resources Specialists,917460.0,26,5,0.2115,0.116008,0.0,0.0,0.727334,0.278918,tasks_reached
+13-1074,Farm Labor Contractors,410.0,8,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+13-1075,Labor Relations Specialists,64590.0,28,1,0.031648,0.011582,0.0,0.0,1.0,1.0,tasks_reached
+13-1081,Logisticians,235640.0,83,26,0.356328,0.213628,0.0,0.0,0.650944,0.068246,tasks_reached
+13-1082,Project Management Specialists,1006160.0,107,11,0.103054,0.06152,1.0,0.896946,0.602927,0.159871,tasks_reached
+13-1111,Management Analysts,893900.0,11,4,0.402759,0.213085,0.0,0.0,0.0,0.448072,tasks_reached
+13-1121,"Meeting, Convention, and Event Planners",134670.0,21,4,0.152297,0.068999,0.0,0.0,0.613786,0.524526,tasks_reached
+13-1131,Fundraisers,105930.0,28,6,0.209658,0.075937,0.0,0.0,0.703947,0.191303,tasks_reached
+13-1141,"Compensation, Benefits, and Job Analysis Specialists",102370.0,25,6,0.238299,0.085173,0.0,0.0,0.717901,0.256198,tasks_reached
+13-1151,Training and Development Specialists,436610.0,20,6,0.373427,0.14888,0.0,0.0,0.493164,0.219137,tasks_reached
+13-1161,Market Research Analysts and Marketing Specialists,861140.0,90,20,0.224255,0.111851,0.0,0.465399,0.304301,0.087774,tasks_reached
+13-1199,"Business Operations Specialists, All Other",1128200.0,116,36,0.300442,0.14993,0.0,0.209935,0.604412,0.051784,tasks_reached
+13-2011,Accountants and Auditors,1448290.0,65,13,0.208458,0.109282,0.231758,0.0,0.676593,0.117572,tasks_reached
+13-2022,Property Appraisers and Assessors,29535.0,52,3,0.078956,0.041572,0.0,0.690295,1.0,0.450423,tasks_reached
+13-2023,Property Appraisers and Assessors,29535.0,66,4,0.063757,0.029806,0.0,0.573089,0.440258,0.37862,tasks_reached
+13-2031,Budget Analysts,47170.0,13,4,0.311993,0.131847,0.0,0.0,0.390561,0.390561,tasks_reached
+13-2041,Credit Analysts,67370.0,11,4,0.436824,0.222724,0.0,0.0,0.860338,0.364061,tasks_reached
+13-2051,Financial and Investment Analysts,340580.0,57,15,0.320006,0.133508,1.0,0.679994,0.286907,0.102324,tasks_reached
+13-2052,Personal Financial Advisors,270480.0,21,7,0.37941,0.20146,0.0,0.0,0.376206,0.230351,tasks_reached
+13-2053,Insurance Underwriters,107820.0,7,1,0.160773,0.107188,0.0,0.0,1.0,1.0,tasks_reached
+13-2054,Financial Risk Specialists,56320.0,56,14,0.302317,0.1222,1.0,0.697683,0.590261,0.14412,tasks_reached
+13-2061,Financial Examiners,62830.0,17,4,0.276346,0.158928,0.0,0.0,0.668618,0.420989,tasks_reached
+13-2071,Credit Counselors,28110.0,51,12,0.365548,0.128521,0.0,0.34145,0.599034,0.152077,tasks_reached
+13-2072,Loan Officers,290530.0,57,11,0.277345,0.155539,0.484615,0.362222,0.736228,0.181894,tasks_reached
+13-2081,"Tax Examiners and Collectors, and Revenue Agents",53530.0,26,2,0.082045,0.041727,0.0,0.0,0.350671,0.649329,tasks_reached
+13-2082,Tax Preparers,73570.0,12,6,0.490269,0.220201,0.0,0.0,0.501885,0.240492,tasks_reached
+13-2099,"Financial Specialists, All Other",127450.0,68,11,0.197885,0.081601,0.0,0.308467,0.510599,0.17396,tasks_reached
+15-1211,Computer Systems Analysts,497800.0,39,20,0.500193,0.320951,0.0,0.0,0.508961,0.088125,tasks_reached
+15-1212,Information Security Analysts,179430.0,12,4,0.360625,0.284643,0.0,0.0,1.0,0.277352,tasks_reached
+15-1221,Computer and Information Research Scientists,38480.0,15,8,0.576657,0.304099,0.0,0.0,0.495441,0.245912,tasks_reached
+15-1231,Computer Network Support Specialists,146450.0,26,12,0.47755,0.361335,0.0,0.0,0.446908,0.113886,tasks_reached
+15-1232,Computer User Support Specialists,697210.0,16,9,0.626907,0.461398,0.0,0.0,0.19216,0.160726,tasks_reached
+15-1241,Computer Network Architects,177010.0,59,19,0.322077,0.197643,0.0,0.0,0.819058,0.098779,tasks_reached
+15-1242,Database Administrators,73180.0,22,7,0.331218,0.211163,0.0,0.172348,0.363541,0.270548,tasks_reached
+15-1243,Database Architects,64770.0,88,21,0.25455,0.140507,0.0,0.496908,0.452722,0.067741,tasks_reached
+15-1244,Network and Computer Systems Administrators,318570.0,20,7,0.374067,0.271325,0.0,0.0,0.41526,0.228174,tasks_reached
+15-1251,Computer Programmers,109870.0,17,11,0.697009,0.478882,0.0,0.0,0.121554,0.141292,tasks_reached
+15-1252,Software Developers,1654440.0,51,9,0.211857,0.112196,0.0,0.647722,0.361876,0.159703,tasks_reached
+15-1253,Software Quality Assurance Analysts and Testers,199800.0,103,20,0.223871,0.145195,0.052547,0.695053,0.619326,0.081849,tasks_reached
+15-1254,Web Developers,78860.0,38,20,0.53231,0.319602,0.047624,0.262284,0.517677,0.091155,tasks_reached
+15-1255,Web and Digital Interface Designers,111400.0,88,21,0.243411,0.123901,0.578996,0.577845,0.566513,0.085945,tasks_reached
+15-1299,"Computer Occupations, All Other",439380.0,229,100,0.451637,0.285072,0.192836,0.177498,0.502932,0.018836,tasks_reached
+15-2011,Actuaries,28340.0,15,3,0.202835,0.07011,0.0,0.0,0.605482,0.461741,tasks_reached
+15-2021,Mathematicians,2220.0,12,8,0.702313,0.298553,0.0,0.0,0.233649,0.175133,tasks_reached
+15-2031,Operations Research Analysts,107760.0,17,12,0.704112,0.381356,0.0,0.0,0.356855,0.132605,tasks_reached
+15-2041,Statisticians,29800.0,44,28,0.662582,0.275139,0.0,0.0,0.387309,0.053518,tasks_reached
+15-2051,Data Scientists,233440.0,90,33,0.371582,0.201796,0.330536,0.460318,0.217747,0.05023,tasks_reached
+15-2099,"Mathematical Science Occupations, All Other",4660.0,19,10,0.557827,0.312394,0.0,0.0,0.36009,0.143406,tasks_reached
+17-1011,"Architects, Except Landscape and Naval",111140.0,24,9,0.370099,0.149175,0.0,0.0,0.504811,0.143603,tasks_reached
+17-1012,Landscape Architects,19580.0,19,4,0.220734,0.136749,0.0,0.0,0.817992,0.293741,tasks_reached
+17-1021,Cartographers and Photogrammetrists,12790.0,14,5,0.373028,0.222318,0.0,0.0,0.6609,0.3391,tasks_reached
+17-1022,Surveyors,53080.0,40,6,0.142999,0.07285,0.0,0.0,0.362451,0.258192,tasks_reached
+17-2011,Aerospace Engineers,68440.0,16,6,0.459773,0.253026,0.0,0.0,0.518092,0.237382,tasks_reached
+17-2021,Agricultural Engineers,1680.0,14,1,0.09273,0.038942,0.0,0.0,0.0,1.0,tasks_reached
+17-2031,Bioengineers and Biomedical Engineers,21860.0,79,4,0.057715,0.028368,0.0,0.482091,0.686919,0.313081,tasks_reached
+17-2041,Chemical Engineers,20330.0,14,1,0.083842,0.039129,0.0,0.0,1.0,1.0,tasks_reached
+17-2051,Civil Engineers,355410.0,71,12,0.189259,0.076439,0.0,0.0,0.789347,0.127095,tasks_reached
+17-2061,Computer Hardware Engineers,75710.0,18,8,0.44658,0.188115,0.0,0.0,0.517767,0.180581,tasks_reached
+17-2071,Electrical Engineers,188790.0,23,6,0.351842,0.199221,0.0,0.0,0.889432,0.359694,tasks_reached
+17-2072,"Electronics Engineers, Except Computer",93940.0,43,12,0.283896,0.131864,0.0,0.0,0.604994,0.210228,tasks_reached
+17-2081,Environmental Engineers,37950.0,29,5,0.172736,0.071489,0.0,0.0,0.792156,0.263947,tasks_reached
+17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",23220.0,70,6,0.092574,0.039785,0.0,0.0,0.798053,0.215117,tasks_reached
+17-2112,Industrial Engineers,350230.0,130,31,0.263944,0.127235,0.0,0.266651,0.583377,0.071648,tasks_reached
+17-2121,Marine Engineers and Naval Architects,8440.0,60,4,0.0672,0.028919,0.0,0.0,0.746552,0.474801,tasks_reached
+17-2131,Materials Engineers,22770.0,21,5,0.223796,0.095015,0.0,0.0,0.797637,0.324978,tasks_reached
+17-2141,Mechanical Engineers,286760.0,79,23,0.336277,0.161784,0.0,0.0,0.586298,0.08999,tasks_reached
+17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers",6770.0,18,1,0.051533,0.026465,0.0,0.0,1.0,1.0,tasks_reached
+17-2161,Nuclear Engineers,14740.0,20,2,0.097274,0.058926,0.0,0.0,0.463404,0.536596,tasks_reached
+17-2171,Petroleum Engineers,18970.0,23,2,0.10435,0.050102,0.0,0.0,1.0,0.833502,tasks_reached
+17-2199,"Engineers, All Other",150750.0,212,21,0.115981,0.053466,0.0,0.186662,0.481315,0.097855,tasks_reached
+17-3011,Architectural and Civil Drafters,109550.0,59,7,0.140985,0.064573,0.263076,0.0,0.933257,0.229409,tasks_reached
+17-3012,Electrical and Electronics Drafters,20020.0,57,7,0.151051,0.091345,0.0,0.0,1.0,0.219105,tasks_reached
+17-3013,Mechanical Drafters,39900.0,15,5,0.396629,0.195704,0.0,0.0,0.521345,0.329059,tasks_reached
+17-3021,Aerospace Engineering and Operations Technologists and Technicians,9060.0,12,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+17-3022,Civil Engineering Technologists and Technicians,62130.0,15,4,0.313185,0.154438,0.0,0.0,0.620054,0.379946,tasks_reached
+17-3023,Electrical and Electronic Engineering Technologists and Technicians,92710.0,255,7,0.032404,0.015811,0.143483,0.742896,1.0,0.280578,tasks_reached
+17-3024,Electro-Mechanical and Mechatronics Technologists and Technicians,14680.0,234,4,0.01861,0.012098,0.0,0.803345,0.557907,0.293779,tasks_reached
+17-3025,Environmental Engineering Technologists and Technicians,12500.0,26,6,0.249787,0.156992,0.0,0.0,0.219651,0.388906,tasks_reached
+17-3026,Industrial Engineering Technologists and Technicians,73410.0,232,7,0.033557,0.015446,0.76209,0.804725,0.481058,0.166342,tasks_reached
+17-3027,Mechanical Engineering Technologists and Technicians,37450.0,236,11,0.051929,0.023521,0.080001,0.779357,0.710343,0.152775,tasks_reached
+17-3028,Calibration Technologists and Technicians,15320.0,186,1,0.006456,0.003589,1.0,0.993544,1.0,1.0,tasks_reached
+17-3029,"Engineering Technologists and Technicians, Except Drafters, All Other",64410.0,225,0,0.0,0.0,0.0,0.816934,0.0,0.0,no_tasks_reached
+17-3031,Surveying and Mapping Technicians,56720.0,63,4,0.071842,0.04412,0.0,0.0,1.0,0.433643,tasks_reached
+19-1011,Animal Scientists,2470.0,9,1,0.13011,0.05276,0.0,0.0,1.0,1.0,tasks_reached
+19-1012,Food Scientists and Technologists,14370.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+19-1013,Soil and Plant Scientists,16600.0,28,3,0.12396,0.071409,0.0,0.0,1.0,0.367078,tasks_reached
+19-1021,Biochemists and Biophysicists,34520.0,24,3,0.147951,0.043308,0.0,0.0,1.0,0.547277,tasks_reached
+19-1022,Microbiologists,19760.0,14,3,0.168634,0.064668,0.0,0.0,1.0,0.689603,tasks_reached
+19-1023,Zoologists and Wildlife Biologists,16920.0,16,1,0.050971,0.033049,0.0,0.0,0.0,1.0,tasks_reached
+19-1029,"Biological Scientists, All Other",59710.0,89,20,0.256568,0.117385,0.0,0.0,0.517818,0.084867,tasks_reached
+19-1031,Conservation Scientists,25590.0,100,6,0.066823,0.03542,0.0,0.0,0.866781,0.236373,tasks_reached
+19-1032,Foresters,9650.0,25,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+19-1041,Epidemiologists,11460.0,17,5,0.295181,0.102467,0.0,0.0,0.728524,0.283717,tasks_reached
+19-1042,"Medical Scientists, Except Epidemiologists",156300.0,14,4,0.296626,0.072332,0.0,0.0,1.0,0.31956,tasks_reached
+19-2011,Astronomers,1560.0,17,3,0.209333,0.095838,0.0,0.0,0.422716,0.430833,tasks_reached
+19-2012,Physicists,21340.0,15,2,0.243218,0.115519,0.0,0.0,0.0,0.566511,tasks_reached
+19-2021,Atmospheric and Space Scientists,8780.0,27,4,0.19081,0.096004,0.0,0.0,1.0,0.299041,tasks_reached
+19-2031,Chemists,83250.0,13,3,0.25988,0.14356,0.0,0.0,0.579907,0.420093,tasks_reached
+19-2032,Materials Scientists,8330.0,16,6,0.430714,0.157659,0.0,0.0,0.720808,0.255574,tasks_reached
+19-2041,"Environmental Scientists and Specialists, Including Health",84930.0,97,10,0.103478,0.037395,0.0,0.0,0.92416,0.18995,tasks_reached
+19-2042,"Geoscientists, Except Hydrologists and Geographers",22510.0,32,3,0.120101,0.053031,0.0,0.0,1.0,0.489743,tasks_reached
+19-2043,Hydrologists,5720.0,25,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+19-2099,"Physical Scientists, All Other",22580.0,24,3,0.10458,0.032837,0.0,0.0,0.460957,0.539043,tasks_reached
+19-3011,Economists,15880.0,34,9,0.238099,0.082058,0.0,0.0,0.554287,0.217585,tasks_reached
+19-3022,Survey Researchers,7720.0,16,3,0.202941,0.105701,0.0,0.0,0.378187,0.43728,tasks_reached
+19-3032,Industrial-Organizational Psychologists,1050.0,25,10,0.363526,0.15543,0.0,0.0,0.482824,0.169746,tasks_reached
+19-3033,Clinical and Counseling Psychologists,72190.0,64,12,0.19686,0.088081,0.0,0.520481,0.414704,0.189014,tasks_reached
+19-3034,School Psychologists,63830.0,53,4,0.069785,0.024591,0.0,0.632472,0.492851,0.279223,tasks_reached
+19-3039,"Psychologists, All Other",17790.0,52,2,0.041645,0.0193,0.0,0.0,0.783083,0.783083,tasks_reached
+19-3041,Sociologists,2950.0,15,6,0.439006,0.147945,0.0,0.0,0.782562,0.303491,tasks_reached
+19-3051,Urban and Regional Planners,43040.0,33,4,0.13086,0.064129,0.240326,0.359901,0.720574,0.303558,tasks_reached
+19-3091,Anthropologists and Archeologists,8070.0,74,6,0.078124,0.035478,0.0,0.0,0.61954,0.338895,tasks_reached
+19-3092,Geographers,1380.0,12,2,0.166895,0.086079,0.0,0.0,0.690706,0.690706,tasks_reached
+19-3093,Historians,3140.0,21,6,0.28465,0.08447,0.0,0.0,0.555086,0.236897,tasks_reached
+19-3094,Political Scientists,5950.0,14,7,0.472354,0.128952,0.0,0.0,0.222221,0.250823,tasks_reached
+19-3099,"Social Scientists and Related Workers, All Other",36970.0,22,5,0.232193,0.105718,0.0,0.0,1.0,0.258896,tasks_reached
+19-4012,Agricultural Technicians,14340.0,49,3,0.067829,0.037076,0.0,0.006088,0.631638,0.368362,tasks_reached
+19-4013,Food Science Technicians,14200.0,16,3,0.231616,0.141843,0.0,0.0,1.0,0.489259,tasks_reached
+19-4021,Biological Technicians,76190.0,18,5,0.340294,0.253859,0.0,0.0,0.282012,0.321687,tasks_reached
+19-4031,Chemical Technicians,55640.0,16,3,0.21069,0.109806,0.0,0.0,0.465368,0.465368,tasks_reached
+19-4042,"Environmental Science and Protection Technicians, Including Health",39390.0,26,4,0.205082,0.108293,0.0,0.0,1.0,0.316558,tasks_reached
+19-4043,"Geological Technicians, Except Hydrologic Technicians",9710.0,56,2,0.05743,0.05044,0.0,0.56256,0.433102,0.566898,tasks_reached
+19-4044,Hydrologic Technicians,2940.0,38,4,0.145206,0.055284,1.0,0.854794,0.250754,0.436767,tasks_reached
+19-4051,Nuclear Technicians,5990.0,55,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+19-4061,Social Science Research Assistants,32940.0,35,8,0.238476,0.13174,0.0,0.43572,0.394929,0.232349,tasks_reached
+19-4071,Forest and Conservation Technicians,31080.0,21,2,0.13453,0.070331,0.0,0.0,1.0,0.55895,tasks_reached
+19-4092,Forensic Science Technicians,19450.0,25,1,0.035361,0.009471,0.0,0.0,1.0,1.0,tasks_reached
+19-4099,"Life, Physical, and Social Science Technicians, All Other",71400.0,45,14,0.320763,0.171399,0.0,0.006369,0.665173,0.148143,tasks_reached
+19-5011,Occupational Health and Safety Specialists,128430.0,22,2,0.097682,0.063301,0.0,0.0,0.64542,0.64542,tasks_reached
+19-5012,Occupational Health and Safety Technicians,31450.0,26,1,0.043055,0.027194,0.0,0.0,1.0,1.0,tasks_reached
+21-1011,"Substance Abuse, Behavioral Disorder, and Mental Health Counselors",173664.537815,23,4,0.201827,0.104082,0.0,0.0,0.798649,0.325609,tasks_reached
+21-1012,"Educational, Guidance, and Career Counselors and Advisors",342350.0,36,8,0.229044,0.088546,0.0,0.0,0.338855,0.194566,tasks_reached
+21-1013,Marriage and Family Therapists,65870.0,16,7,0.593547,0.299496,0.0,0.0,0.588063,0.181427,tasks_reached
+21-1014,"Substance Abuse, Behavioral Disorder, and Mental Health Counselors",266715.462185,28,11,0.441203,0.18936,0.0,0.0,0.409221,0.139957,tasks_reached
+21-1015,Rehabilitation Counselors,88930.0,17,4,0.280755,0.174024,0.0,0.0,1.0,0.369288,tasks_reached
+21-1021,"Child, Family, and School Social Workers",382960.0,23,7,0.386111,0.209914,0.0,0.0,0.681072,0.239817,tasks_reached
+21-1022,Healthcare Social Workers,185940.0,17,2,0.129513,0.086923,0.0,0.0,1.0,0.664434,tasks_reached
+21-1023,Mental Health and Substance Abuse Social Workers,125910.0,13,3,0.263681,0.149533,0.0,0.0,0.694233,0.507916,tasks_reached
+21-1091,Health Education Specialists,65150.0,16,1,0.055038,0.030579,0.0,0.0,1.0,1.0,tasks_reached
+21-1092,Probation Officers and Correctional Treatment Specialists,86820.0,21,1,0.042759,0.024667,0.0,0.0,1.0,1.0,tasks_reached
+21-1093,Social and Human Service Assistants,424220.0,20,5,0.230626,0.109032,0.0,0.0,0.73622,0.340022,tasks_reached
+21-1094,Community Health Workers,60730.0,29,11,0.401891,0.146967,0.0,0.0,0.398943,0.242211,tasks_reached
+21-2011,Clergy,58080.0,21,7,0.360785,0.157095,0.0,0.0,0.25794,0.184176,tasks_reached
+21-2021,"Directors, Religious Activities and Education",21460.0,19,5,0.269198,0.087731,0.0,0.0,0.579968,0.301935,tasks_reached
+23-1011,Lawyers,747750.0,23,7,0.356756,0.131024,0.0,0.0,0.182922,0.182922,tasks_reached
+23-1012,Judicial Law Clerks,13220.0,19,3,0.204039,0.110954,0.0,0.0,0.593645,0.406355,tasks_reached
+23-1021,"Administrative Law Judges, Adjudicators, and Hearing Officers",16230.0,14,4,0.331363,0.158187,0.0,0.0,0.810096,0.37606,tasks_reached
+23-1022,"Arbitrators, Mediators, and Conciliators",7860.0,20,5,0.295095,0.10574,0.0,0.0,0.738311,0.283126,tasks_reached
+23-1023,"Judges, Magistrate Judges, and Magistrates",25580.0,21,3,0.178445,0.09295,0.0,0.0,0.63567,0.436601,tasks_reached
+23-2011,Paralegals and Legal Assistants,367220.0,13,4,0.317775,0.120039,0.0,0.0,0.339854,0.346722,tasks_reached
+23-2093,"Title Examiners, Abstractors, and Searchers",48170.0,17,4,0.277249,0.183188,0.0,0.0,0.759435,0.326971,tasks_reached
+25-1011,"Business Teachers, Postsecondary",81780.0,25,9,0.42817,0.149652,0.0,0.0,0.206742,0.234338,tasks_reached
+25-1021,"Computer Science Teachers, Postsecondary",36240.0,26,4,0.189286,0.099907,0.0,0.0,0.87175,0.378417,tasks_reached
+25-1022,"Mathematical Science Teachers, Postsecondary",48820.0,24,3,0.113826,0.038454,0.0,0.0,0.727063,0.380628,tasks_reached
+25-1031,"Architecture Teachers, Postsecondary",9120.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1032,"Engineering Teachers, Postsecondary",39910.0,24,3,0.132383,0.030034,0.0,0.0,0.647128,0.372148,tasks_reached
+25-1041,"Agricultural Sciences Teachers, Postsecondary",8700.0,23,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1042,"Biological Science Teachers, Postsecondary",53250.0,27,3,0.117186,0.048004,0.0,0.0,0.0,0.509924,tasks_reached
+25-1043,"Forestry and Conservation Science Teachers, Postsecondary",1310.0,25,2,0.05971,0.019037,0.0,0.0,0.572165,0.572165,tasks_reached
+25-1051,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",11480.0,26,1,0.022325,0.00893,0.0,0.0,1.0,1.0,tasks_reached
+25-1052,"Chemistry Teachers, Postsecondary",20390.0,28,1,0.047658,0.026336,0.0,0.0,1.0,1.0,tasks_reached
+25-1053,"Environmental Science Teachers, Postsecondary",7130.0,25,1,0.031441,0.014972,0.0,0.0,1.0,1.0,tasks_reached
+25-1054,"Physics Teachers, Postsecondary",13590.0,24,2,0.104585,0.020252,0.0,0.0,1.0,0.565608,tasks_reached
+25-1061,"Anthropology and Archeology Teachers, Postsecondary",5260.0,27,3,0.117063,0.029669,0.0,0.0,0.401792,0.409519,tasks_reached
+25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",11430.0,23,1,0.045347,0.011845,0.0,0.0,0.0,1.0,tasks_reached
+25-1063,"Economics Teachers, Postsecondary",12420.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1064,"Geography Teachers, Postsecondary",3290.0,25,1,0.032932,0.021955,0.0,0.0,1.0,1.0,tasks_reached
+25-1065,"Political Science Teachers, Postsecondary",17170.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1066,"Psychology Teachers, Postsecondary",41610.0,29,3,0.084347,0.034085,0.0,0.0,0.762216,0.506878,tasks_reached
+25-1067,"Sociology Teachers, Postsecondary",12380.0,24,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1071,"Health Specialties Teachers, Postsecondary",229720.0,23,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1072,"Nursing Instructors and Teachers, Postsecondary",74250.0,29,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1081,"Education Teachers, Postsecondary",59090.0,24,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1082,"Library Science Teachers, Postsecondary",4100.0,25,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1111,"Criminal Justice and Law Enforcement Teachers, Postsecondary",13560.0,23,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1112,"Law Teachers, Postsecondary",22800.0,23,1,0.064187,0.027604,0.0,0.0,1.0,1.0,tasks_reached
+25-1113,"Social Work Teachers, Postsecondary",13350.0,24,1,0.054918,0.023088,0.0,0.0,0.0,1.0,tasks_reached
+25-1121,"Art, Drama, and Music Teachers, Postsecondary",97890.0,28,2,0.098143,0.037639,0.0,0.0,0.494301,0.505699,tasks_reached
+25-1122,"Communications Teachers, Postsecondary",29260.0,23,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1123,"English Language and Literature Teachers, Postsecondary",59590.0,33,4,0.103202,0.036985,0.0,0.0,0.71637,0.432857,tasks_reached
+25-1124,"Foreign Language and Literature Teachers, Postsecondary",21170.0,25,1,0.043683,0.020042,0.0,0.0,1.0,1.0,tasks_reached
+25-1125,"History Teachers, Postsecondary",19860.0,25,1,0.018884,0.00593,0.0,0.0,1.0,1.0,tasks_reached
+25-1126,"Philosophy and Religion Teachers, Postsecondary",20840.0,23,1,0.044276,0.020717,0.0,0.0,0.0,1.0,tasks_reached
+25-1192,"Family and Consumer Sciences Teachers, Postsecondary",2630.0,23,1,0.057897,0.031632,0.0,0.0,1.0,1.0,tasks_reached
+25-1193,"Recreation and Fitness Studies Teachers, Postsecondary",12680.0,24,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-1194,"Career/Technical Education Teachers, Postsecondary",111150.0,20,10,0.542345,0.194374,0.0,0.0,0.512188,0.153461,tasks_reached
+25-2011,"Preschool Teachers, Except Special Education",445080.0,34,2,0.065944,0.027139,0.0,0.0,0.540647,0.540647,tasks_reached
+25-2012,"Kindergarten Teachers, Except Special Education",114410.0,37,4,0.111198,0.040825,0.0,0.0,0.818506,0.303727,tasks_reached
+25-2021,"Elementary School Teachers, Except Special Education",1393310.0,38,4,0.115386,0.041238,0.0,0.0,0.365859,0.365859,tasks_reached
+25-2022,"Middle School Teachers, Except Special and Career/Technical Education",620370.0,35,3,0.087884,0.027115,0.0,0.0,0.497259,0.497259,tasks_reached
+25-2023,"Career/Technical Education Teachers, Middle School",14200.0,31,2,0.069078,0.012718,0.0,0.0,0.330222,0.669778,tasks_reached
+25-2031,"Secondary School Teachers, Except Special and Career/Technical Education",1072540.0,32,1,0.028663,0.011427,0.0,0.0,1.0,1.0,tasks_reached
+25-2032,"Career/Technical Education Teachers, Secondary School",104450.0,33,1,0.033789,0.010466,0.0,0.0,1.0,1.0,tasks_reached
+25-2051,"Special Education Teachers, Preschool",28200.0,36,7,0.188828,0.094556,0.0,0.0,0.886718,0.208054,tasks_reached
+25-2055,"Special Education Teachers, Kindergarten and Elementary School",115785.0,44,4,0.091134,0.049194,1.0,0.908866,0.510856,0.308192,tasks_reached
+25-2056,"Special Education Teachers, Kindergarten and Elementary School",115785.0,70,4,0.061325,0.028272,0.0,0.540028,0.476602,0.296485,tasks_reached
+25-2057,"Special Education Teachers, Middle School",95330.0,40,2,0.046067,0.015931,0.0,0.0,0.651711,0.651711,tasks_reached
+25-2058,"Special Education Teachers, Secondary School",162780.0,40,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+25-2059,"Special Education Teachers, All Other",39350.0,20,1,0.047313,0.019905,0.0,0.0,0.0,1.0,tasks_reached
+25-3011,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",36260.0,39,4,0.115048,0.040986,0.0,0.0,0.445291,0.445291,tasks_reached
+25-3021,Self-Enrichment Teachers,308520.0,30,3,0.100688,0.049023,0.0,0.0,0.439296,0.455594,tasks_reached
+25-3031,"Substitute Teachers, Short-Term",481300.0,18,5,0.268875,0.096923,0.0,0.0,0.268487,0.268487,tasks_reached
+25-3041,Tutors,174660.0,19,10,0.581972,0.217208,0.0,0.0,0.367464,0.148881,tasks_reached
+25-4011,Archivists,7050.0,13,2,0.128303,0.043188,0.0,0.0,0.217775,0.782225,tasks_reached
+25-4012,Curators,12280.0,15,3,0.196571,0.050864,0.0,0.0,0.342013,0.352718,tasks_reached
+25-4013,Museum Technicians and Conservators,13070.0,26,2,0.08381,0.056543,0.0,0.0,1.0,0.7845,tasks_reached
+25-4022,Librarians and Media Collections Specialists,131830.0,88,8,0.108653,0.063673,0.125908,0.0,0.602207,0.166791,tasks_reached
+25-4031,Library Technicians,73770.0,35,5,0.134472,0.097012,0.0,0.0,0.557466,0.391876,tasks_reached
+25-9021,Farm and Home Management Educators,10260.0,15,3,0.232695,0.12099,0.0,0.0,0.364003,0.364003,tasks_reached
+25-9031,Instructional Coordinators,210850.0,54,16,0.297566,0.114368,0.778063,0.0,0.337465,0.110488,tasks_reached
+25-9042,"Teaching Assistants, Except Postsecondary",458433.333333,62,7,0.12393,0.064228,0.0,0.512511,0.680688,0.269811,tasks_reached
+25-9043,"Teaching Assistants, Except Postsecondary",458433.333333,64,0,0.0,0.0,0.0,0.508737,0.0,0.0,no_tasks_reached
+25-9044,"Teaching Assistants, Postsecondary",155010.0,20,8,0.487644,0.180879,0.0,0.0,0.080568,0.215512,tasks_reached
+25-9049,"Teaching Assistants, Except Postsecondary",458433.333333,34,0,0.0,0.0,0.0,1.0,0.0,0.0,no_tasks_reached
+27-1011,Art Directors,50370.0,16,8,0.478586,0.239315,0.0,0.0,0.351379,0.205727,tasks_reached
+27-1012,Craft Artists,4370.0,16,5,0.327427,0.148308,0.0,0.0,0.480483,0.33153,tasks_reached
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",10000.0,32,7,0.276845,0.126932,0.0,0.0,0.649533,0.257756,tasks_reached
+27-1014,Special Effects Artists and Animators,21280.0,14,7,0.661323,0.360233,0.0,0.0,0.431115,0.190235,tasks_reached
+27-1021,Commercial and Industrial Designers,30250.0,17,8,0.519036,0.203804,0.0,0.0,0.61409,0.296139,tasks_reached
+27-1022,Fashion Designers,20910.0,20,3,0.168867,0.065825,0.0,0.0,1.0,0.52617,tasks_reached
+27-1023,Floral Designers,40160.0,16,2,0.109241,0.050857,0.0,0.0,0.0,0.721032,tasks_reached
+27-1024,Graphic Designers,214260.0,19,12,0.722209,0.366531,0.0,0.0,0.502436,0.146235,tasks_reached
+27-1025,Interior Designers,69580.0,16,2,0.133868,0.053828,0.0,0.0,0.0,0.567715,tasks_reached
+27-1026,Merchandise Displayers and Window Trimmers,192480.0,25,2,0.102317,0.046462,0.0,0.0,1.0,0.564898,tasks_reached
+27-1027,Set and Exhibit Designers,10850.0,27,3,0.113105,0.038753,0.0,0.0,1.0,0.384172,tasks_reached
+27-2011,Actors,38800.0,19,7,0.394408,0.302787,0.0,0.0,0.743838,0.211178,tasks_reached
+27-2012,Producers and Directors,145270.0,129,14,0.125124,0.051845,0.0,0.0,0.794442,0.112167,tasks_reached
+27-2021,Athletes and Sports Competitors,14370.0,9,1,0.124383,0.056532,0.0,0.0,1.0,1.0,tasks_reached
+27-2022,Coaches and Scouts,250940.0,28,7,0.301134,0.153721,0.0,0.0,0.840435,0.224566,tasks_reached
+27-2023,"Umpires, Referees, and Other Sports Officials",15080.0,16,1,0.060441,0.024965,0.0,0.0,1.0,1.0,tasks_reached
+27-2031,Dancers,9060.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+27-2032,Choreographers,3430.0,18,2,0.095607,0.024568,0.0,0.0,1.0,0.618005,tasks_reached
+27-2041,Music Directors and Composers,12330.0,68,9,0.150297,0.062421,0.0,0.0,1.0,0.157928,tasks_reached
+27-2042,Musicians and Singers,38350.0,57,3,0.029931,0.009598,0.0,0.0,0.736756,0.402557,tasks_reached
+27-2091,"Disc Jockeys, Except Radio",8170.0,3,3,1.0,0.655889,1.0,0.0,1.0,0.350966,tasks_reached
+27-3011,Broadcast Announcers and Radio Disc Jockeys,23880.0,24,4,0.175967,0.0829,0.0,0.0,0.688396,0.403716,tasks_reached
+27-3023,"News Analysts, Reporters, and Journalists",41550.0,65,13,0.214804,0.088504,0.0,0.0,0.609455,0.126222,tasks_reached
+27-3031,Public Relations Specialists,280590.0,19,9,0.502709,0.223486,0.0,0.0,0.267434,0.253141,tasks_reached
+27-3041,Editors,95480.0,21,10,0.57028,0.206336,0.0,0.0,0.411222,0.139334,tasks_reached
+27-3042,Technical Writers,55530.0,15,10,0.695544,0.371864,0.0,0.0,0.346815,0.165936,tasks_reached
+27-3043,Writers and Authors,47800.0,40,23,0.56733,0.178407,0.17479,0.0,0.311536,0.119727,tasks_reached
+27-3091,Interpreters and Translators,53360.0,17,11,0.643863,0.343352,0.0,0.0,0.599841,0.156625,tasks_reached
+27-3092,Court Reporters and Simultaneous Captioners,12630.0,14,2,0.132097,0.083426,0.0,0.0,1.0,0.629718,tasks_reached
+27-3099,"Media and Communication Workers, All Other",23590.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+27-4011,Audio and Video Technicians,70080.0,29,6,0.195849,0.124013,0.0,0.0,0.68479,0.297766,tasks_reached
+27-4012,Broadcast Technicians,21080.0,29,2,0.047334,0.030339,0.0,0.0,0.835896,0.835896,tasks_reached
+27-4014,Sound Engineering Technicians,13050.0,14,2,0.130426,0.115754,0.0,0.0,0.54619,0.54619,tasks_reached
+27-4021,Photographers,51230.0,29,4,0.17979,0.113326,0.0,0.0,0.555313,0.384556,tasks_reached
+27-4031,"Camera Operators, Television, Video, and Film",24460.0,24,2,0.07816,0.04501,0.0,0.0,0.699503,0.699503,tasks_reached
+27-4032,Film and Video Editors,28860.0,23,9,0.466375,0.263995,0.0,0.0,0.763139,0.161938,tasks_reached
+29-1011,Chiropractors,37630.0,11,3,0.280677,0.146736,0.0,0.0,0.401013,0.401013,tasks_reached
+29-1021,"Dentists, General",113490.0,20,1,0.056301,0.019376,0.0,0.0,1.0,1.0,tasks_reached
+29-1022,Oral and Maxillofacial Surgeons,5330.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+29-1023,Orthodontists,5150.0,11,1,0.094591,0.023648,0.0,0.0,1.0,1.0,tasks_reached
+29-1024,Prosthodontists,760.0,12,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+29-1031,Dietitians and Nutritionists,76570.0,28,6,0.263909,0.122219,0.0,0.0,0.252205,0.239008,tasks_reached
+29-1041,Optometrists,41890.0,10,1,0.110434,0.072715,0.0,0.0,1.0,1.0,tasks_reached
+29-1051,Pharmacists,328870.0,20,3,0.173682,0.082485,0.0,0.0,0.334088,0.370712,tasks_reached
+29-1071,Physician Assistants,155540.0,28,3,0.142408,0.075265,0.0,0.0,0.0,0.468403,tasks_reached
+29-1081,Podiatrists,9520.0,11,1,0.106308,0.067054,0.0,0.0,1.0,1.0,tasks_reached
+29-1122,Occupational Therapists,152280.0,38,4,0.120954,0.06345,0.0,0.0,1.0,0.346373,tasks_reached
+29-1123,Physical Therapists,248630.0,24,2,0.084282,0.036075,0.0,0.0,1.0,0.632148,tasks_reached
+29-1124,Radiation Therapists,18700.0,22,2,0.090951,0.043979,0.0,0.0,1.0,0.707675,tasks_reached
+29-1125,Recreational Therapists,15060.0,11,3,0.274517,0.154204,0.0,0.0,1.0,0.431544,tasks_reached
+29-1126,Respiratory Therapists,136420.0,22,1,0.050577,0.035823,0.0,0.0,1.0,1.0,tasks_reached
+29-1127,Speech-Language Pathologists,178790.0,23,3,0.135795,0.086234,0.0,0.0,1.0,0.597324,tasks_reached
+29-1128,Exercise Physiologists,8110.0,25,6,0.276469,0.130226,0.0,0.0,0.365792,0.203529,tasks_reached
+29-1129,"Therapists, All Other",19320.0,55,9,0.166707,0.073259,0.0,0.0,0.637794,0.145271,tasks_reached
+29-1131,Veterinarians,80630.0,23,3,0.129986,0.086848,0.0,0.0,0.587666,0.412334,tasks_reached
+29-1141,Registered Nurses,3282010.0,138,27,0.207611,0.105788,0.0,0.0,0.809292,0.084509,tasks_reached
+29-1151,Nurse Anesthetists,50350.0,24,1,0.043062,0.029928,0.0,0.0,1.0,1.0,tasks_reached
+29-1161,Nurse Midwives,8280.0,21,3,0.156601,0.062393,0.0,0.0,0.699278,0.444489,tasks_reached
+29-1171,Nurse Practitioners,307390.0,27,6,0.229332,0.122074,0.0,0.0,0.392649,0.263571,tasks_reached
+29-1181,Audiologists,14730.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+29-1211,Anesthesiologists,41890.0,18,2,0.093119,0.059157,0.0,0.0,0.72523,0.72523,tasks_reached
+29-1212,Cardiologists,18020.0,44,5,0.14122,0.070248,1.0,0.85878,0.53637,0.312477,tasks_reached
+29-1213,Dermatologists,10080.0,57,2,0.047657,0.026469,0.0,0.645234,1.0,0.655879,tasks_reached
+29-1214,Emergency Medicine Physicians,33680.0,56,6,0.134774,0.066077,0.0,0.615618,0.776474,0.210557,tasks_reached
+29-1215,Family Medicine Physicians,107950.0,13,3,0.288525,0.191265,0.0,0.0,0.765361,0.480918,tasks_reached
+29-1216,General Internal Medicine Physicians,66640.0,19,3,0.168996,0.079191,0.0,0.0,1.0,0.445937,tasks_reached
+29-1217,Neurologists,7700.0,63,6,0.115168,0.057301,0.0,0.565701,0.969579,0.303074,tasks_reached
+29-1218,Obstetricians and Gynecologists,19900.0,15,1,0.081301,0.060976,0.0,0.0,1.0,1.0,tasks_reached
+29-1221,"Pediatricians, General",42960.0,17,4,0.248838,0.09904,0.0,0.0,0.59378,0.40622,tasks_reached
+29-1222,"Physicians, Pathologists",11800.0,58,1,0.01861,0.008224,0.0,0.672084,1.0,1.0,tasks_reached
+29-1223,Psychiatrists,24800.0,12,2,0.165879,0.05704,0.0,0.0,1.0,0.596527,tasks_reached
+29-1224,Radiologists,26290.0,56,3,0.068632,0.034326,0.0,0.654733,1.0,0.380234,tasks_reached
+29-1229,"Physicians, All Other",315360.0,140,13,0.104253,0.054632,0.0,0.242908,0.685181,0.117149,tasks_reached
+29-1241,"Ophthalmologists, Except Pediatric",12110.0,57,1,0.022142,0.006141,0.0,0.633851,1.0,1.0,tasks_reached
+29-1242,"Orthopedic Surgeons, Except Pediatric",14160.0,14,1,0.081556,0.036243,1.0,0.918444,1.0,1.0,tasks_reached
+29-1243,Pediatric Surgeons,1050.0,13,0,0.0,0.0,0.0,1.0,0.0,0.0,no_tasks_reached
+29-1249,"Surgeons, All Other",24080.0,13,0,0.0,0.0,0.0,1.0,0.0,0.0,no_tasks_reached
+29-1291,Acupuncturists,8440.0,18,2,0.115151,0.051602,0.0,0.0,1.0,0.582816,tasks_reached
+29-1292,Dental Hygienists,219070.0,18,1,0.067042,0.020907,0.0,0.0,0.0,1.0,tasks_reached
+29-1299,"Healthcare Diagnosing or Treating Practitioners, All Other",30870.0,36,6,0.186178,0.094808,0.0,0.0,0.491998,0.227489,tasks_reached
+29-2011,Clinical Laboratory Technologists and Technicians,174951.239447,90,3,0.034309,0.01816,0.0,0.157042,1.0,0.405763,tasks_reached
+29-2012,Clinical Laboratory Technologists and Technicians,168088.760553,39,1,0.01822,0.008386,0.0,0.436267,1.0,1.0,tasks_reached
+29-2031,Cardiovascular Technologists and Technicians,61180.0,25,1,0.035064,0.032935,0.0,0.0,1.0,1.0,tasks_reached
+29-2032,Diagnostic Medical Sonographers,86460.0,20,1,0.057613,0.039419,0.0,0.0,1.0,1.0,tasks_reached
+29-2033,Nuclear Medicine Technologists,16960.0,17,3,0.199954,0.168378,0.0,0.0,1.0,0.417431,tasks_reached
+29-2034,Radiologic Technologists and Technicians,223460.0,73,1,0.015416,0.008935,0.0,0.322301,1.0,1.0,tasks_reached
+29-2035,Magnetic Resonance Imaging Technologists,41530.0,25,2,0.082017,0.026106,0.0,0.0,1.0,0.61547,tasks_reached
+29-2036,Medical Dosimetrists,3970.0,42,2,0.040724,0.025691,0.0,0.566465,0.868416,0.868416,tasks_reached
+29-2042,Emergency Medical Technicians,177980.0,17,2,0.111557,0.059666,1.0,0.888443,0.583239,0.583239,tasks_reached
+29-2043,Paramedics,99530.0,16,1,0.050351,0.014808,1.0,0.949649,1.0,1.0,tasks_reached
+29-2051,Dietetic Technicians,29950.0,14,3,0.219525,0.146796,0.0,0.0,0.624776,0.624776,tasks_reached
+29-2052,Pharmacy Technicians,487920.0,21,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+29-2053,Psychiatric Technicians,136300.0,16,2,0.158289,0.083745,0.0,0.0,0.246682,0.753318,tasks_reached
+29-2055,Surgical Technologists,113890.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+29-2056,Veterinary Technologists and Technicians,131320.0,31,2,0.064469,0.032637,0.0,0.0,0.491053,0.508947,tasks_reached
+29-2057,Ophthalmic Medical Technicians,76520.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+29-2061,Licensed Practical and Licensed Vocational Nurses,632430.0,23,1,0.057305,0.029217,0.0,0.0,1.0,1.0,tasks_reached
+29-2072,Medical Records Specialists,187910.0,22,2,0.174612,0.0959,1.0,0.825388,1.0,0.538482,tasks_reached
+29-2081,"Opticians, Dispensing",79690.0,21,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+29-2091,Orthotists and Prosthetists,9930.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+29-2092,Hearing Aid Specialists,10580.0,11,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+29-2099,"Health Technologists and Technicians, All Other",174060.0,104,4,0.039273,0.020443,0.0,0.22709,0.66664,0.50372,tasks_reached
+29-9021,Health Information Technologists and Medical Registrars,37620.0,23,2,0.151529,0.087064,1.0,0.848471,1.0,0.542572,tasks_reached
+29-9091,Athletic Trainers,28950.0,23,6,0.279992,0.171681,0.0,0.0,0.678625,0.29941,tasks_reached
+29-9092,Genetic Counselors,3510.0,19,6,0.352577,0.140471,0.0,0.0,0.653791,0.23261,tasks_reached
+29-9093,Surgical Assistants,22860.0,52,0,0.0,0.0,0.0,0.488471,0.0,0.0,no_tasks_reached
+29-9099,"Healthcare Practitioners and Technical Workers, All Other",36970.0,37,6,0.159786,0.064409,0.0,0.025807,0.725468,0.262982,tasks_reached
+31-1121,Home Health and Personal Care Aides,1994070.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+31-1122,Home Health and Personal Care Aides,1994070.0,11,5,0.480902,0.264562,0.0,0.0,0.504325,0.318468,tasks_reached
+31-1131,Nursing Assistants,1388430.0,33,4,0.113057,0.052654,0.0,0.0,0.351478,0.406789,tasks_reached
+31-1132,Orderlies,53020.0,24,1,0.059021,0.049374,0.0,0.0,1.0,1.0,tasks_reached
+31-1133,Psychiatric Aides,34900.0,17,1,0.070584,0.062114,0.0,0.0,1.0,1.0,tasks_reached
+31-2011,Occupational Therapy Assistants,47910.0,22,2,0.104205,0.092109,0.0,0.0,1.0,0.532398,tasks_reached
+31-2012,Occupational Therapy Aides,5000.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+31-2021,Physical Therapist Assistants,108010.0,21,1,0.061083,0.032878,0.0,0.0,0.0,1.0,tasks_reached
+31-2022,Physical Therapist Aides,44010.0,19,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+31-9011,Massage Therapists,96040.0,14,2,0.14786,0.058258,0.0,0.0,1.0,0.563242,tasks_reached
+31-9091,Dental Assistants,375430.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+31-9092,Medical Assistants,793460.0,20,2,0.112115,0.057378,0.0,0.0,0.745174,0.745174,tasks_reached
+31-9093,Medical Equipment Preparers,72760.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+31-9094,Medical Transcriptionists,43070.0,15,2,0.065998,0.039316,0.0,0.0,1.0,0.687897,tasks_reached
+31-9095,Pharmacy Aides,41100.0,17,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+31-9096,Veterinary Assistants and Laboratory Animal Caretakers,114190.0,28,1,0.037956,0.026338,0.0,0.0,1.0,1.0,tasks_reached
+31-9097,Phlebotomists,138880.0,24,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+31-9099,"Healthcare Support Workers, All Other",103650.0,23,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+33-1011,First-Line Supervisors of Correctional Officers,53390.0,23,3,0.111239,0.068798,0.0,0.0,0.68347,0.441272,tasks_reached
+33-1012,First-Line Supervisors of Police and Detectives,153130.0,20,4,0.212934,0.097476,0.0,0.0,0.573291,0.42658,tasks_reached
+33-1021,First-Line Supervisors of Firefighting and Prevention Workers,93680.0,79,2,0.028188,0.015501,0.0,0.0,1.0,0.503702,tasks_reached
+33-1091,First-Line Supervisors of Security Workers,70310.0,21,3,0.157944,0.071215,0.0,0.0,1.0,0.456102,tasks_reached
+33-2011,Firefighters,332240.0,77,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+33-2021,Fire Inspectors and Investigators,14050.0,68,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+33-2022,Forest Fire Inspectors and Prevention Specialists,2780.0,16,1,0.06343,0.061486,0.0,0.0,1.0,1.0,tasks_reached
+33-3011,Bailiffs,16910.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+33-3012,Correctional Officers and Jailers,365380.0,27,1,0.040871,0.039909,0.0,0.0,0.0,1.0,tasks_reached
+33-3021,Detectives and Criminal Investigators,110790.0,120,6,0.051998,0.027388,0.0,0.441178,1.0,0.270653,tasks_reached
+33-3031,Fish and Game Wardens,6420.0,24,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+33-3041,Parking Enforcement Workers,7770.0,23,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+33-3051,Police and Sheriff's Patrol Officers,666990.0,129,6,0.051748,0.032537,0.0,0.417031,0.804996,0.245561,tasks_reached
+33-3052,Transit and Railroad Police,3000.0,14,1,0.11009,0.05215,0.0,0.0,1.0,1.0,tasks_reached
+33-9011,Animal Control Workers,11790.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+33-9021,Private Detectives and Investigators,38700.0,17,2,0.164434,0.127819,0.0,0.0,1.0,0.50855,tasks_reached
+33-9031,Gambling Surveillance Officers and Gambling Investigators,10000.0,8,1,0.133296,0.120213,0.0,0.0,1.0,1.0,tasks_reached
+33-9032,Security Guards,1241770.0,14,1,0.068234,0.064986,0.0,0.0,1.0,1.0,tasks_reached
+33-9091,Crossing Guards and Flaggers,90180.0,12,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",143590.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+33-9093,Transportation Security Screeners,46340.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+33-9094,School Bus Monitors,72140.0,1,1,1.0,0.49595,1.0,0.0,0.0,1.0,tasks_reached
+33-9099,"Protective Service Workers, All Other",83110.0,21,2,0.088397,0.04042,0.0,0.0,0.522193,0.522193,tasks_reached
+35-1011,Chefs and Head Cooks,182320.0,21,5,0.220323,0.09262,0.0,0.0,1.0,0.263548,tasks_reached
+35-1012,First-Line Supervisors of Food Preparation and Serving Workers,1187460.0,26,2,0.064485,0.030026,0.0,0.0,1.0,0.643699,tasks_reached
+35-2011,"Cooks, Fast Food",668230.0,19,1,0.051209,0.034566,0.0,0.0,1.0,1.0,tasks_reached
+35-2012,"Cooks, Institution and Cafeteria",448260.0,17,2,0.092128,0.054338,0.0,0.0,0.687363,0.687363,tasks_reached
+35-2013,"Cooks, Private Household",900.0,13,3,0.240324,0.102785,0.0,0.0,0.329944,0.366724,tasks_reached
+35-2014,"Cooks, Restaurant",1452130.0,20,4,0.190692,0.133244,0.0,0.0,1.0,0.389845,tasks_reached
+35-2015,"Cooks, Short Order",150420.0,11,1,0.099536,0.081998,0.0,0.0,1.0,1.0,tasks_reached
+35-2021,Food Preparation Workers,888770.0,31,2,0.059964,0.041924,0.0,0.0,1.0,0.55284,tasks_reached
+35-3011,Bartenders,745610.0,20,2,0.060078,0.023036,0.0,0.0,0.261435,0.738565,tasks_reached
+35-3023,Fast Food and Counter Workers,3780930.0,84,2,0.02674,0.010886,0.0,0.0,0.269047,0.730953,tasks_reached
+35-3031,Waiters and Waitresses,2302690.0,25,1,0.027772,0.016538,0.0,0.0,0.0,1.0,tasks_reached
+35-3041,"Food Servers, Nonrestaurant",271780.0,14,1,0.059997,0.051424,0.0,0.0,1.0,1.0,tasks_reached
+35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,522010.0,24,1,0.056577,0.042543,0.0,0.0,0.0,1.0,tasks_reached
+35-9021,Dishwashers,471670.0,13,1,0.068776,0.055984,0.0,0.0,1.0,1.0,tasks_reached
+35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",427150.0,22,1,0.062461,0.018157,0.0,0.0,0.0,1.0,tasks_reached
+37-1011,First-Line Supervisors of Housekeeping and Janitorial Workers,174660.0,26,5,0.206039,0.134906,0.0,0.0,0.877838,0.293183,tasks_reached
+37-1012,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",124130.0,28,3,0.115546,0.073295,0.0,0.0,1.0,0.464074,tasks_reached
+37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",2199900.0,23,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+37-2012,Maids and Housekeeping Cleaners,854910.0,25,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+37-2021,Pest Control Workers,96110.0,15,2,0.228461,0.156528,0.0,0.0,0.0,0.544645,tasks_reached
+37-3011,Landscaping and Groundskeeping Workers,943430.0,27,1,0.032507,0.020317,0.0,0.0,1.0,1.0,tasks_reached
+37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",25200.0,10,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+37-3013,Tree Trimmers and Pruners,47870.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+39-1013,First-Line Supervisors of Gambling Services Workers,25530.0,63,3,0.057412,0.022409,0.0,0.0,1.0,0.567774,tasks_reached
+39-1014,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",92830.0,8,4,0.512453,0.255826,1.0,0.487547,0.53222,0.368326,tasks_reached
+39-1022,First-Line Supervisors of Personal Service Workers,107060.0,21,3,0.129802,0.056632,0.0,0.180559,1.0,0.444393,tasks_reached
+39-2011,Animal Trainers,20110.0,19,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+39-2021,Animal Caretakers,277300.0,22,3,0.153946,0.097034,0.0,0.0,0.637142,0.430009,tasks_reached
+39-3011,Gambling Dealers,82980.0,21,1,0.054724,0.024984,0.0,0.0,1.0,1.0,tasks_reached
+39-3012,Gambling and Sports Book Writers and Runners,7600.0,22,1,0.083435,0.040608,0.0,0.0,1.0,1.0,tasks_reached
+39-3021,Motion Picture Projectionists,1950.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+39-3031,"Ushers, Lobby Attendants, and Ticket Takers",119210.0,23,1,0.061822,0.047417,0.0,0.0,1.0,1.0,tasks_reached
+39-3091,Amusement and Recreation Attendants,371590.0,19,2,0.189141,0.102051,0.0,0.0,1.0,0.504776,tasks_reached
+39-3092,Costume Attendants,6290.0,21,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+39-3093,"Locker Room, Coatroom, and Dressing Room Attendants",14960.0,23,2,0.105706,0.05885,0.0,0.0,0.273115,0.726885,tasks_reached
+39-4011,Embalmers,3420.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+39-4012,Crematory Operators,2950.0,1,1,1.0,0.44975,1.0,0.0,0.0,1.0,tasks_reached
+39-4021,Funeral Attendants,30560.0,26,3,0.095739,0.058607,0.0,0.0,0.132817,0.605947,tasks_reached
+39-4031,"Morticians, Undertakers, and Funeral Arrangers",25700.0,22,2,0.103534,0.055256,0.0,0.0,1.0,0.664272,tasks_reached
+39-5011,Barbers,18100.0,20,2,0.128862,0.060886,0.0,0.0,0.338353,0.661647,tasks_reached
+39-5012,"Hairdressers, Hairstylists, and Cosmetologists",295460.0,23,4,0.213199,0.138195,0.0,0.0,0.705434,0.386183,tasks_reached
+39-5091,"Makeup Artists, Theatrical and Performance",3320.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+39-5092,Manicurists and Pedicurists,147820.0,18,1,0.06065,0.018953,0.0,0.0,1.0,1.0,tasks_reached
+39-5093,Shampooers,8890.0,4,1,0.203977,0.150871,0.0,0.0,1.0,1.0,tasks_reached
+39-5094,Skincare Specialists,70240.0,18,6,0.347334,0.183228,0.0,0.0,0.629598,0.219491,tasks_reached
+39-6011,Baggage Porters and Bellhops,31220.0,17,2,0.102973,0.074763,0.0,0.0,0.17735,0.82265,tasks_reached
+39-6012,Concierges,44200.0,18,4,0.269296,0.202608,0.0,0.0,1.0,0.330483,tasks_reached
+39-7011,Tour and Travel Guides,45447.987527,19,5,0.306974,0.178312,0.0,0.0,0.417825,0.375052,tasks_reached
+39-7012,Tour and Travel Guides,3562.012473,17,2,0.179626,0.143114,0.0,0.0,1.0,0.573147,tasks_reached
+39-9011,Childcare Workers,520180.0,44,6,0.14548,0.078834,0.0,0.0,0.615355,0.252971,tasks_reached
+39-9031,Exercise Trainers and Group Fitness Instructors,303620.0,22,10,0.61287,0.245851,0.0,0.0,0.79244,0.152071,tasks_reached
+39-9032,Recreation Workers,309640.0,24,8,0.327907,0.139436,0.0,0.0,0.386882,0.258826,tasks_reached
+39-9041,Residential Advisors,82810.0,30,6,0.205045,0.119664,0.0,0.0,0.796334,0.304163,tasks_reached
+41-1011,First-Line Supervisors of Retail Sales Workers,1113160.0,21,6,0.287947,0.1372,0.0,0.0,0.544445,0.246495,tasks_reached
+41-1012,First-Line Supervisors of Non-Retail Sales Workers,219010.0,18,6,0.321618,0.156351,0.0,0.0,0.762496,0.295586,tasks_reached
+41-2011,Cashiers,3148030.0,29,4,0.179625,0.096368,0.0,0.0,0.117936,0.40571,tasks_reached
+41-2012,Gambling Change Persons and Booth Cashiers,21930.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+41-2021,Counter and Rental Clerks,398620.0,16,4,0.257703,0.102899,0.0,0.0,0.422136,0.31945,tasks_reached
+41-2022,Parts Salespersons,265060.0,19,3,0.145451,0.050355,0.0,0.0,0.17951,0.482752,tasks_reached
+41-2031,Retail Salespersons,3800250.0,24,5,0.289919,0.173508,0.0,0.0,0.183133,0.295052,tasks_reached
+41-3011,Advertising Sales Agents,97470.0,20,11,0.536886,0.228093,0.0,0.0,0.556337,0.165975,tasks_reached
+41-3021,Insurance Sales Agents,469480.0,19,3,0.198282,0.082444,0.0,0.0,1.0,0.593138,tasks_reached
+41-3031,"Securities, Commodities, and Financial Services Sales Agents",472300.0,87,15,0.192948,0.10046,0.060913,0.127963,0.5528,0.167758,tasks_reached
+41-3041,Travel Agents,59150.0,8,2,0.25919,0.140155,0.0,0.0,0.410346,0.589654,tasks_reached
+41-3091,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",1189330.0,22,10,0.48601,0.275675,1.0,0.51399,0.398366,0.171174,tasks_reached
+41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",293930.0,49,20,0.4433,0.209103,0.0,0.0,0.471025,0.09645,tasks_reached
+41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",1266860.0,19,7,0.448967,0.24177,0.0,0.0,0.34975,0.276203,tasks_reached
+41-9011,Demonstrators and Product Promoters,64770.0,24,7,0.321038,0.149037,0.0,0.0,0.566588,0.290859,tasks_reached
+41-9012,Models,5350.0,18,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+41-9021,Real Estate Brokers,49590.0,19,1,0.044886,0.028139,0.0,0.0,1.0,1.0,tasks_reached
+41-9022,Real Estate Sales Agents,190600.0,33,7,0.223131,0.108899,0.0,0.0,0.838189,0.237079,tasks_reached
+41-9031,Sales Engineers,56690.0,25,12,0.508362,0.278947,0.0,0.0,0.379804,0.143569,tasks_reached
+41-9041,Telemarketers,66430.0,12,5,0.390946,0.168327,0.0,0.0,0.444549,0.331385,tasks_reached
+41-9091,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",4590.0,12,3,0.297734,0.121982,0.0,0.0,0.176485,0.53846,tasks_reached
+43-1011,First-Line Supervisors of Office and Administrative Support Workers,1495580.0,29,11,0.402749,0.20414,0.0,0.0,0.525538,0.141653,tasks_reached
+43-2011,"Switchboard Operators, Including Answering Service",35730.0,19,3,0.183669,0.151535,0.0,0.0,0.326871,0.467458,tasks_reached
+43-2021,Telephone Operators,3950.0,16,2,0.102672,0.075615,0.0,0.0,1.0,0.55343,tasks_reached
+43-2099,"Communications Equipment Operators, All Other",1390.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+43-3011,Bill and Account Collectors,165020.0,15,3,0.215353,0.185048,0.0,0.0,1.0,0.350412,tasks_reached
+43-3021,Billing and Posting Clerks,417500.0,56,11,0.211912,0.115255,0.284666,0.0,0.904016,0.172372,tasks_reached
+43-3031,"Bookkeeping, Accounting, and Auditing Clerks",1455770.0,30,13,0.443193,0.277119,0.0,0.0,0.466287,0.11893,tasks_reached
+43-3041,Gambling Cage Workers,13490.0,17,2,0.085745,0.057393,0.0,0.0,1.0,0.560952,tasks_reached
+43-3051,Payroll and Timekeeping Clerks,156950.0,22,2,0.112814,0.072723,0.0,0.0,0.674672,0.674672,tasks_reached
+43-3061,Procurement Clerks,59900.0,19,4,0.228907,0.14098,0.0,0.0,1.0,0.317144,tasks_reached
+43-3071,Tellers,339340.0,29,5,0.142697,0.097223,0.0,0.0,0.902626,0.488698,tasks_reached
+43-4011,Brokerage Clerks,40090.0,10,3,0.288855,0.159138,0.0,0.0,1.0,0.467066,tasks_reached
+43-4021,Correspondence Clerks,6260.0,21,8,0.515556,0.326688,0.0,0.0,0.278245,0.187939,tasks_reached
+43-4031,"Court, Municipal, and License Clerks",170010.0,94,11,0.137524,0.066448,0.0,0.0,0.751046,0.131209,tasks_reached
+43-4041,"Credit Authorizers, Checkers, and Clerks",11960.0,25,4,0.229834,0.122453,0.269237,0.0,1.0,0.341075,tasks_reached
+43-4051,Customer Service Representatives,2725930.0,15,4,0.353312,0.190801,0.0,0.037917,0.495757,0.376667,tasks_reached
+43-4061,"Eligibility Interviewers, Government Programs",156260.0,17,4,0.290813,0.15164,0.0,0.0,0.550595,0.329012,tasks_reached
+43-4071,File Clerks,78980.0,19,6,0.390184,0.305367,0.0,0.0,0.30697,0.200739,tasks_reached
+43-4081,"Hotel, Motel, and Resort Desk Clerks",261430.0,20,1,0.05529,0.020994,0.0,0.0,1.0,1.0,tasks_reached
+43-4111,"Interviewers, Except Eligibility and Loan",157310.0,16,5,0.305708,0.175656,0.0,0.0,0.274641,0.332803,tasks_reached
+43-4121,"Library Assistants, Clerical",80070.0,33,4,0.110546,0.085138,0.0,0.0,0.756549,0.416222,tasks_reached
+43-4131,Loan Interviewers and Clerks,173100.0,18,2,0.115981,0.051331,0.0,0.0,1.0,0.663187,tasks_reached
+43-4141,New Accounts Clerks,38030.0,15,3,0.273168,0.166019,0.0,0.0,1.0,0.47359,tasks_reached
+43-4151,Order Clerks,83420.0,19,6,0.336729,0.213049,0.0,0.0,0.6635,0.242338,tasks_reached
+43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",92580.0,19,5,0.312241,0.16153,0.0,0.0,0.82573,0.279153,tasks_reached
+43-4171,Receptionists and Information Clerks,964530.0,19,10,0.56492,0.370976,0.0,0.0,0.34242,0.182676,tasks_reached
+43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,127440.0,21,5,0.258128,0.126317,0.0,0.0,0.848958,0.279613,tasks_reached
+43-5011,Cargo and Freight Agents,97800.0,55,6,0.150691,0.082647,0.0,0.0,1.0,0.315416,tasks_reached
+43-5021,Couriers and Messengers,71920.0,17,1,0.047128,0.045528,0.0,0.0,1.0,1.0,tasks_reached
+43-5031,Public Safety Telecommunicators,101140.0,18,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+43-5032,"Dispatchers, Except Police, Fire, and Ambulance",211000.0,13,2,0.180099,0.148206,0.0,0.0,0.426348,0.573652,tasks_reached
+43-5041,"Meter Readers, Utilities",19620.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+43-5051,Postal Service Clerks,78060.0,21,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+43-5052,Postal Service Mail Carriers,336040.0,22,1,0.050043,0.023978,0.0,0.0,1.0,1.0,tasks_reached
+43-5053,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",111930.0,17,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+43-5061,"Production, Planning, and Expediting Clerks",385000.0,17,7,0.404387,0.234859,0.0,0.0,0.714675,0.19815,tasks_reached
+43-5071,"Shipping, Receiving, and Inventory Clerks",857630.0,11,1,0.110685,0.079062,0.0,0.0,1.0,1.0,tasks_reached
+43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",49720.0,22,3,0.154298,0.102838,0.0,0.0,0.856097,0.560185,tasks_reached
+43-6011,Executive Secretaries and Executive Administrative Assistants,472770.0,22,10,0.48786,0.359498,0.0,0.0,0.43427,0.159464,tasks_reached
+43-6012,Legal Secretaries and Administrative Assistants,154540.0,14,4,0.2993,0.164796,0.0,0.0,0.219226,0.380831,tasks_reached
+43-6013,Medical Secretaries and Administrative Assistants,830760.0,16,5,0.31303,0.23429,0.0,0.0,1.0,0.305321,tasks_reached
+43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",1737820.0,32,11,0.383095,0.280677,0.0,0.0,0.32022,0.160631,tasks_reached
+43-9021,Data Entry Keyers,135280.0,9,7,0.799457,0.596356,0.0,0.0,0.433476,0.216202,tasks_reached
+43-9022,Word Processors and Typists,36030.0,20,13,0.660667,0.455071,0.0,0.0,0.453224,0.143202,tasks_reached
+43-9031,Desktop Publishers,4000.0,18,10,0.574962,0.321879,0.0,0.0,0.379375,0.192234,tasks_reached
+43-9041,Insurance Claims and Policy Processing Clerks,229070.0,50,8,0.160213,0.100835,0.267285,0.0,0.610543,0.204433,tasks_reached
+43-9051,"Mail Clerks and Mail Machine Operators, Except Postal Service",62730.0,29,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+43-9061,"Office Clerks, General",2510550.0,21,11,0.558875,0.396727,0.0,0.0,0.454036,0.147041,tasks_reached
+43-9071,"Office Machine Operators, Except Computer",24740.0,18,1,0.071714,0.044022,0.0,0.0,1.0,1.0,tasks_reached
+43-9081,Proofreaders and Copy Markers,5160.0,11,6,0.642327,0.25719,0.0,0.0,0.396375,0.2462,tasks_reached
+43-9111,Statistical Assistants,5900.0,14,11,0.846782,0.563812,0.0,0.0,0.440926,0.155459,tasks_reached
+45-1011,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",29530.0,100,4,0.044273,0.037028,0.268416,0.0,0.785433,0.320938,tasks_reached
+45-2011,Agricultural Inspectors,12090.0,22,1,0.059376,0.032223,0.0,0.0,0.0,1.0,tasks_reached
+45-2021,Animal Breeders,1730.0,24,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+45-2041,"Graders and Sorters, Agricultural Products",26870.0,6,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+45-2091,Agricultural Equipment Operators,30940.0,17,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",261690.0,63,3,0.054803,0.032061,0.0,0.0,0.71582,0.441796,tasks_reached
+45-2093,"Farmworkers, Farm, Ranch, and Aquacultural Animals",35420.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+45-4011,Forest and Conservation Workers,5630.0,21,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+45-4021,Fallers,4110.0,19,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+45-4022,Logging Equipment Operators,22520.0,9,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+45-4023,Log Graders and Scalers,3310.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-1011,First-Line Supervisors of Construction Trades and Extraction Workers,806080.0,30,3,0.09553,0.059653,0.0,0.0,0.0,0.491729,tasks_reached
+47-2011,Boilermakers,10170.0,18,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2021,Brickmasons and Blockmasons,53520.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2022,Stonemasons,8750.0,17,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2031,Carpenters,697740.0,66,2,0.021553,0.015901,0.0,0.0,0.19128,0.80872,tasks_reached
+47-2041,Carpet Installers,14980.0,16,1,0.041347,0.018803,0.0,0.0,1.0,1.0,tasks_reached
+47-2042,"Floor Layers, Except Carpet, Wood, and Hard Tiles",24850.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2043,Floor Sanders and Finishers,4140.0,7,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2044,Tile and Stone Setters,38740.0,25,1,0.023768,0.014855,0.0,0.0,1.0,1.0,tasks_reached
+47-2051,Cement Masons and Concrete Finishers,205230.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2053,Terrazzo Workers and Finishers,1450.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2061,Construction Laborers,1057660.0,32,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2071,"Paving, Surfacing, and Tamping Equipment Operators",45680.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2072,Pile Driver Operators,3040.0,5,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2073,Operating Engineers and Other Construction Equipment Operators,469270.0,28,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2081,Drywall and Ceiling Tile Installers,82900.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2082,Tapers,12500.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2111,Electricians,742580.0,21,1,0.03801,0.028621,0.0,0.0,1.0,1.0,tasks_reached
+47-2121,Glaziers,57000.0,27,1,0.03182,0.008206,0.0,0.0,1.0,1.0,tasks_reached
+47-2131,"Insulation Workers, Floor, Ceiling, and Wall",38610.0,10,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2132,"Insulation Workers, Mechanical",25640.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2141,"Painters, Construction and Maintenance",224180.0,19,1,0.056748,0.022773,0.0,0.0,0.0,1.0,tasks_reached
+47-2142,Paperhangers,1520.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2151,Pipelayers,33580.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2152,"Plumbers, Pipefitters, and Steamfitters",455940.0,94,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2161,Plasterers and Stucco Masons,20880.0,15,1,0.081078,0.027023,0.0,0.0,1.0,1.0,tasks_reached
+47-2171,Reinforcing Iron and Rebar Workers,14140.0,7,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2181,Roofers,136740.0,28,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2211,Sheet Metal Workers,117470.0,24,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2221,Structural Iron and Steel Workers,64720.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-2231,Solar Photovoltaic Installers,28280.0,26,1,0.02949,0.029412,0.0,0.0,0.0,1.0,tasks_reached
+47-3011,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",15660.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-3012,Helpers--Carpenters,24610.0,18,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-3013,Helpers--Electricians,64440.0,25,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-3014,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",7220.0,11,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-3015,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",43640.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-3016,Helpers--Roofers,5170.0,18,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-4011,Construction and Building Inspectors,137210.0,64,4,0.06181,0.029718,0.0,0.39007,1.0,0.436438,tasks_reached
+47-4021,Elevator and Escalator Installers and Repairers,23340.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-4031,Fence Erectors,22640.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-4041,Hazardous Materials Removal Workers,50570.0,21,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-4051,Highway Maintenance Workers,151750.0,19,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-4061,Rail-Track Laying and Maintenance Equipment Operators,16480.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,29050.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-4091,Miscellaneous Construction and Related Workers,1556.168376,12,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-4099,Miscellaneous Construction and Related Workers,31973.831624,20,1,0.051556,0.022937,0.0,0.0,0.0,1.0,tasks_reached
+47-5011,"Derrick Operators, Oil and Gas",11040.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-5012,"Rotary Drill Operators, Oil and Gas",13090.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-5013,"Service Unit Operators, Oil and Gas",44120.0,19,1,0.075155,0.033752,0.0,0.0,1.0,1.0,tasks_reached
+47-5022,"Excavating and Loading Machine and Dragline Operators, Surface Mining",34210.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-5023,"Earth Drillers, Except Oil and Gas",17410.0,30,0,0.0,0.0,0.0,0.060892,0.0,0.0,no_tasks_reached
+47-5032,"Explosives Workers, Ordnance Handling Experts, and Blasters",5680.0,31,0,0.0,0.0,0.0,0.054623,0.0,0.0,no_tasks_reached
+47-5041,Continuous Mining Machine Operators,14340.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-5043,"Roof Bolters, Mining",2230.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-5044,"Loading and Moving Machine Operators, Underground Mining",6130.0,42,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-5049,"Underground Mining Machine Operators, All Other",3480.0,21,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-5051,"Rock Splitters, Quarry",3080.0,9,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-5071,"Roustabouts, Oil and Gas",45330.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+47-5081,Helpers--Extraction Workers,6720.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",600680.0,22,4,0.165132,0.095076,0.0,0.0,0.80179,0.370645,tasks_reached
+49-2011,"Computer, Automated Teller, and Office Machine Repairers",73010.0,25,2,0.093105,0.064847,0.0,0.0,0.4043,0.5957,tasks_reached
+49-2021,"Radio, Cellular, and Tower Equipment Installers and Repairers",11400.0,32,1,0.025791,0.021956,0.0,0.0,0.0,1.0,tasks_reached
+49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers",153890.0,40,6,0.143029,0.086689,0.0,0.0,0.888831,0.281802,tasks_reached
+49-2091,Avionics Technicians,20900.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-2092,"Electric Motor, Power Tool, and Related Repairers",16570.0,39,1,0.040597,0.025641,0.0,0.0,1.0,1.0,tasks_reached
+49-2093,"Electrical and Electronics Installers and Repairers, Transportation Equipment",7310.0,15,2,0.083495,0.06472,0.0,0.0,1.0,0.738324,tasks_reached
+49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",59990.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-2095,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",23040.0,16,2,0.16524,0.101681,0.0,0.0,0.493438,0.506562,tasks_reached
+49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles",10140.0,12,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-2097,Audiovisual Equipment Installers and Repairers,22170.0,11,3,0.265789,0.144777,0.0,0.0,0.298959,0.474922,tasks_reached
+49-2098,Security and Fire Alarm Systems Installers,81510.0,16,3,0.147601,0.052834,0.0,0.0,0.755587,0.408526,tasks_reached
+49-3011,Aircraft Mechanics and Service Technicians,136390.0,38,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-3021,Automotive Body and Related Repairers,155220.0,25,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-3022,Automotive Glass Installers and Repairers,18940.0,18,1,0.066488,0.046256,0.0,0.0,1.0,1.0,tasks_reached
+49-3023,Automotive Service Technicians and Mechanics,688840.0,75,3,0.045988,0.035473,0.0,0.0,0.682434,0.363923,tasks_reached
+49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,287230.0,26,1,0.042545,0.033324,0.0,0.0,1.0,1.0,tasks_reached
+49-3041,Farm Equipment Mechanics and Service Technicians,36880.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-3042,"Mobile Heavy Equipment Mechanics, Except Engines",180270.0,20,2,0.108533,0.080725,0.0,0.0,1.0,0.543544,tasks_reached
+49-3043,Rail Car Repairers,18300.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-3051,Motorboat Mechanics and Service Technicians,24250.0,13,1,0.080891,0.053461,0.0,0.0,0.0,1.0,tasks_reached
+49-3052,Motorcycle Mechanics,14010.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,34240.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-3091,Bicycle Repairers,12590.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-3092,Recreational Vehicle Service Technicians,18710.0,17,2,0.125497,0.043821,0.0,0.0,0.539079,0.539079,tasks_reached
+49-3093,Tire Repairers and Changers,106620.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9011,Mechanical Door Repairers,27970.0,25,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door",46920.0,39,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",396870.0,75,3,0.038923,0.028649,0.0,0.0,1.0,0.449481,tasks_reached
+49-9031,Home Appliance Repairers,31940.0,31,1,0.040108,0.018911,0.0,0.0,1.0,1.0,tasks_reached
+49-9041,Industrial Machinery Mechanics,421940.0,16,1,0.062475,0.050979,0.0,0.0,0.0,1.0,tasks_reached
+49-9043,"Maintenance Workers, Machinery",56540.0,18,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9044,Millwrights,40660.0,23,1,0.032274,0.02737,0.0,0.0,0.0,1.0,tasks_reached
+49-9045,"Refractory Materials Repairers, Except Brickmasons",1100.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9051,Electrical Power-Line Installers and Repairers,123680.0,23,1,0.043494,0.030052,0.0,0.0,1.0,1.0,tasks_reached
+49-9052,Telecommunications Line Installers and Repairers,98360.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9061,Camera and Photographic Equipment Repairers,2010.0,15,1,0.076522,0.040993,0.0,0.0,1.0,1.0,tasks_reached
+49-9062,Medical Equipment Repairers,60830.0,21,2,0.080512,0.069704,0.0,0.0,1.0,0.784688,tasks_reached
+49-9063,Musical Instrument Repairers and Tuners,5730.0,37,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9064,Watch and Clock Repairers,1300.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9071,"Maintenance and Repair Workers, General",1531700.0,30,1,0.043521,0.03313,0.0,0.0,0.0,1.0,tasks_reached
+49-9081,Wind Turbine Service Technicians,11220.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers",28260.0,19,1,0.056971,0.045933,0.0,0.0,1.0,1.0,tasks_reached
+49-9092,Commercial Divers,3430.0,25,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9094,Locksmiths and Safe Repairers,15550.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9095,Manufactured Building and Mobile Home Installers,2610.0,14,1,0.073026,0.036513,0.0,0.0,1.0,1.0,tasks_reached
+49-9096,Riggers,24190.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9097,Signal and Track Switch Repairers,8210.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9098,"Helpers--Installation, Maintenance, and Repair Workers",97540.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+49-9099,"Installation, Maintenance, and Repair Workers, All Other",183690.0,38,1,0.047928,0.042843,0.0,0.0,0.0,1.0,tasks_reached
+51-1011,First-Line Supervisors of Production and Operating Workers,685140.0,20,5,0.24263,0.135317,0.0,0.0,0.798412,0.271339,tasks_reached
+51-2011,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",32890.0,30,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-2021,"Coil Winders, Tapers, and Finishers",12170.0,11,1,0.117252,0.108341,0.0,0.0,1.0,1.0,tasks_reached
+51-2022,"Electrical, Electronic, and Electromechanical Assemblers, Except Coil Winders, Tapers, and Finishers",216105.291021,17,2,0.098191,0.066087,0.0,0.0,0.824026,0.824026,tasks_reached
+51-2023,"Electrical, Electronic, and Electromechanical Assemblers, Except Coil Winders, Tapers, and Finishers",45034.708979,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-2031,Engine and Other Machine Assemblers,38420.0,12,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-2041,Structural Metal Fabricators and Fitters,53380.0,23,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-2051,Fiberglass Laminators and Fabricators,18520.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-2061,Timing Device Assemblers and Adjusters,230.0,17,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-2092,Miscellaneous Assemblers and Fabricators,1207819.791674,11,2,0.224206,0.109709,0.0,0.0,1.0,0.527854,tasks_reached
+51-3011,Bakers,231890.0,18,4,0.19933,0.122639,0.0,0.0,0.900059,0.366148,tasks_reached
+51-3021,Butchers and Meat Cutters,140040.0,12,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-3022,"Meat, Poultry, and Fish Cutters and Trimmers",141090.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-3023,Slaughterers and Meat Packers,67500.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-3091,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",19500.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-3092,Food Batchmakers,171660.0,25,1,0.029657,0.010887,0.0,0.0,1.0,1.0,tasks_reached
+51-3093,Food Cooking Machine Operators and Tenders,27660.0,17,1,0.06142,0.02942,0.0,0.0,1.0,1.0,tasks_reached
+51-4021,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",65700.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4022,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",8760.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4023,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",22350.0,19,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",174430.0,33,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4032,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",5310.0,17,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4033,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",70110.0,18,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4034,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",18970.0,18,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4035,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",13810.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4041,Machinists,298790.0,29,3,0.073542,0.019772,0.0,0.0,0.814002,0.453902,tasks_reached
+51-4051,Metal-Refining Furnace Operators and Tenders,20330.0,15,1,0.08421,0.078947,0.0,0.0,1.0,1.0,tasks_reached
+51-4052,"Pourers and Casters, Metal",5830.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4061,"Model Makers, Metal and Plastic",3230.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4062,"Patternmakers, Metal and Plastic",1570.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4071,Foundry Mold and Coremakers,12720.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4072,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",154820.0,33,1,0.022318,0.021203,0.0,0.0,1.0,1.0,tasks_reached
+51-4081,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",129850.0,21,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4111,Tool and Die Makers,55130.0,18,1,0.057855,0.023587,0.0,0.0,1.0,1.0,tasks_reached
+51-4121,"Welders, Cutters, Solderers, and Brazers",424040.0,93,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4122,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",36290.0,29,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4191,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",14590.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-4192,"Layout Workers, Metal and Plastic",5610.0,14,1,0.052579,0.028545,0.0,0.0,1.0,1.0,tasks_reached
+51-4193,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",31510.0,38,1,0.042392,0.032116,0.0,0.0,1.0,1.0,tasks_reached
+51-4194,"Tool Grinders, Filers, and Sharpeners",5730.0,18,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-5111,Prepress Technicians and Workers,23070.0,25,1,0.090932,0.086581,0.0,0.0,1.0,1.0,tasks_reached
+51-5112,Printing Press Operators,145110.0,23,1,0.045199,0.035155,0.0,0.0,1.0,1.0,tasks_reached
+51-5113,Print Binding and Finishing Workers,36470.0,26,1,0.050042,0.046704,0.0,0.0,1.0,1.0,tasks_reached
+51-6011,Laundry and Dry-Cleaning Workers,195360.0,32,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-6021,"Pressers, Textile, Garment, and Related Materials",26830.0,28,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-6031,Sewing Machine Operators,109590.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-6041,Shoe and Leather Workers and Repairers,7640.0,27,1,0.029909,0.019173,0.0,0.0,1.0,1.0,tasks_reached
+51-6042,Shoe Machine Operators and Tenders,3270.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-6051,"Sewers, Hand",2240.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-6052,"Tailors, Dressmakers, and Custom Sewers",16290.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-6061,Textile Bleaching and Dyeing Machine Operators and Tenders,5820.0,25,1,0.034865,0.031802,0.0,0.0,1.0,1.0,tasks_reached
+51-6062,"Textile Cutting Machine Setters, Operators, and Tenders",8960.0,18,1,0.067307,0.043029,0.0,0.0,1.0,1.0,tasks_reached
+51-6063,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",14530.0,20,1,0.051618,0.030971,0.0,0.0,1.0,1.0,tasks_reached
+51-6064,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",20600.0,24,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-6091,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",14900.0,21,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-6092,Fabric and Apparel Patternmakers,2860.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-6093,Upholsterers,20990.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-7011,Cabinetmakers and Bench Carpenters,79540.0,20,1,0.032977,0.015168,0.0,0.0,0.0,1.0,tasks_reached
+51-7021,Furniture Finishers,14230.0,22,1,0.035152,0.010466,0.0,0.0,0.0,1.0,tasks_reached
+51-7031,"Model Makers, Wood",360.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-7032,"Patternmakers, Wood",180.0,20,1,0.048725,0.03059,0.0,0.0,0.0,1.0,tasks_reached
+51-7041,"Sawing Machine Setters, Operators, and Tenders, Wood",43140.0,24,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-7042,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",63350.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-8011,Nuclear Power Reactor Operators,5720.0,20,1,0.054669,0.032241,0.0,0.0,1.0,1.0,tasks_reached
+51-8012,Power Distributors and Dispatchers,9180.0,15,2,0.139468,0.105725,0.0,0.0,1.0,0.680848,tasks_reached
+51-8013,Power Plant Operators,30720.0,63,1,0.017872,0.016845,0.0,0.0,0.0,1.0,tasks_reached
+51-8021,Stationary Engineers and Boiler Operators,30780.0,25,2,0.102194,0.093808,0.0,0.0,0.524669,0.524669,tasks_reached
+51-8031,Water and Wastewater Treatment Plant and System Operators,126750.0,8,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-8091,Chemical Plant and System Operators,17840.0,19,2,0.099882,0.083252,0.0,0.0,1.0,0.745151,tasks_reached
+51-8092,Gas Plant Operators,15910.0,19,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-8093,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",34860.0,24,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-8099,"Plant and System Operators, All Other",15950.0,19,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9011,Chemical Equipment Operators and Tenders,127410.0,23,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",54200.0,21,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9021,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",28550.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9022,"Grinding and Polishing Workers, Hand",11850.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders",100840.0,20,1,0.057034,0.051878,0.0,0.0,0.0,1.0,tasks_reached
+51-9031,"Cutters and Trimmers, Hand",7070.0,18,1,0.059967,0.051803,0.0,0.0,1.0,1.0,tasks_reached
+51-9032,"Cutting and Slicing Machine Setters, Operators, and Tenders",47540.0,28,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9041,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",57310.0,28,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9051,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",16160.0,18,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers",591180.0,32,6,0.177846,0.100649,0.0,0.0,0.827653,0.314817,tasks_reached
+51-9071,Jewelers and Precious Stone and Metal Workers,23420.0,124,1,0.01179,0.003932,0.0,0.0,1.0,1.0,tasks_reached
+51-9081,Dental Laboratory Technicians,33920.0,17,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9082,Medical Appliance Technicians,11490.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9083,Ophthalmic Laboratory Technicians,18740.0,18,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9111,Packaging and Filling Machine Operators and Tenders,383860.0,20,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9123,"Painting, Coating, and Decorating Workers",8470.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9124,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",159500.0,59,1,0.011158,0.010623,0.0,0.0,1.0,1.0,tasks_reached
+51-9141,Semiconductor Processing Technicians,32150.0,24,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9151,Photographic Process Workers and Processing Machine Operators,5550.0,32,3,0.112602,0.092222,0.0,0.0,1.0,0.498081,tasks_reached
+51-9161,Computer Numerically Controlled Tool Operators,176950.0,31,1,0.030109,0.022106,0.0,0.026651,1.0,1.0,tasks_reached
+51-9162,Computer Numerically Controlled Tool Programmers,28230.0,21,4,0.226181,0.145915,0.0,0.047708,0.860204,0.380953,tasks_reached
+51-9191,Adhesive Bonding Machine Operators and Tenders,12170.0,17,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9192,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",13890.0,11,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9193,Cooling and Freezing Equipment Operators and Tenders,6590.0,19,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9194,Etchers and Engravers,8390.0,30,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9195,"Molders, Shapers, and Casters, Except Metal and Plastic",34750.0,109,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9196,"Paper Goods Machine Setters, Operators, and Tenders",96950.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9197,Tire Builders,20970.0,23,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9198,Helpers--Production Workers,167490.0,34,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+51-9199,"Production Workers, All Other",277060.0,4,0,0.0,0.0,0.0,1.0,0.0,0.0,no_tasks_reached
+53-1041,Aircraft Cargo Handling Supervisors,10160.0,6,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-1042,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",151377.5,47,14,0.349863,0.202085,0.0,0.0,0.811807,0.155504,tasks_reached
+53-1043,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",151377.5,22,6,0.303552,0.193661,0.0,0.129846,1.0,0.234619,tasks_reached
+53-1044,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",151377.5,9,2,0.220154,0.10429,1.0,0.779846,1.0,0.695387,tasks_reached
+53-1049,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",151377.5,3,0,0.0,0.0,0.0,1.0,0.0,0.0,no_tasks_reached
+53-2011,"Airline Pilots, Copilots, and Flight Engineers",99300.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-2012,Commercial Pilots,51830.0,26,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-2021,Air Traffic Controllers,22400.0,23,2,0.066165,0.033646,0.0,0.0,0.534395,0.534395,tasks_reached
+53-2022,Airfield Operations Specialists,16640.0,27,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-2031,Flight Attendants,130110.0,25,1,0.038149,0.026582,0.0,0.0,0.0,1.0,tasks_reached
+53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",12080.0,11,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-3031,Driver/Sales Workers,417420.0,12,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-3032,Heavy and Tractor-Trailer Truck Drivers,2070480.0,31,2,0.070433,0.049622,0.0,0.0,1.0,0.644621,tasks_reached
+53-3033,Light Truck Drivers,994410.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-3051,"Bus Drivers, School",387920.0,34,0,0.0,0.0,0.0,0.48641,0.0,0.0,no_tasks_reached
+53-3052,"Bus Drivers, Transit and Intercity",148980.0,15,1,0.056807,0.042037,0.0,0.0,1.0,1.0,tasks_reached
+53-3053,Shuttle Drivers and Chauffeurs,229630.0,64,2,0.029902,0.013941,0.0,0.560227,1.0,0.54752,tasks_reached
+53-3054,Taxi Drivers,17510.0,21,0,0.0,0.0,0.0,1.0,0.0,0.0,no_tasks_reached
+53-4011,Locomotive Engineers,31990.0,15,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers",3300.0,25,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-4022,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",12460.0,55,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-4031,Railroad Conductors and Yardmasters,42710.0,22,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-4041,Subway and Streetcar Operators,9200.0,12,1,0.082321,0.055102,0.0,0.0,1.0,1.0,tasks_reached
+53-5011,Sailors and Marine Oilers,31360.0,28,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-5021,"Captains, Mates, and Pilots of Water Vessels",35390.0,82,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-5022,Motorboat Operators,2380.0,17,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-5031,Ship Engineers,8580.0,17,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-6011,Bridge and Lock Tenders,2720.0,18,1,0.060107,0.033086,0.0,0.0,1.0,1.0,tasks_reached
+53-6021,Parking Attendants,134650.0,18,1,0.079584,0.066262,0.0,0.0,1.0,1.0,tasks_reached
+53-6031,Automotive and Watercraft Service Attendants,98270.0,15,1,0.029185,0.020854,0.0,0.0,1.0,1.0,tasks_reached
+53-6041,Traffic Technicians,7580.0,24,2,0.104509,0.058665,0.0,0.0,0.644571,0.644571,tasks_reached
+53-6051,Transportation Inspectors,23320.0,71,4,0.063758,0.034086,0.263917,0.0,0.614748,0.407788,tasks_reached
+53-6061,Passenger Attendants,25340.0,14,3,0.258015,0.173952,0.0,0.0,0.308,0.467001,tasks_reached
+53-7011,Conveyor Operators and Tenders,26060.0,23,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-7021,Crane and Tower Operators,42000.0,11,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-7031,Dredge Operators,1030.0,6,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-7041,Hoist and Winch Operators,2480.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-7051,Industrial Truck and Tractor Operators,805770.0,11,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-7061,Cleaners of Vehicles and Equipment,373960.0,21,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",2982530.0,40,2,0.10432,0.1001,0.0,0.034339,1.0,0.505564,tasks_reached
+53-7063,Machine Feeders and Offbearers,46690.0,13,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-7064,"Packers and Packagers, Hand",601440.0,12,2,0.192764,0.160304,0.0,0.0,1.0,0.552214,tasks_reached
+53-7065,Stockers and Order Fillers,2779530.0,80,3,0.04332,0.022043,0.0,0.0,0.348309,0.375146,tasks_reached
+53-7071,Gas Compressor and Gas Pumping Station Operators,5110.0,13,1,0.083998,0.078664,0.0,0.0,1.0,1.0,tasks_reached
+53-7072,"Pump Operators, Except Wellhead Pumpers",12600.0,14,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-7073,Wellhead Pumpers,17350.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-7081,Refuse and Recyclable Material Collectors,139180.0,16,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+53-7121,"Tank Car, Truck, and Ship Loaders",10920.0,19,0,0.0,0.0,0.0,0.0,0.0,0.0,no_tasks_reached
+17-3019,"Drafters, All Other",16010.0,0,0,,,,,,,no_task_profile
+19-1099,"Life Scientists, All Other",7320.0,0,0,,,,,,,no_task_profile
+21-1019,"Counselors, All Other",33340.0,0,0,,,,,,,no_task_profile
+21-1029,"Social Workers, All Other",64940.0,0,0,,,,,,,no_task_profile
+21-1099,"Community and Social Service Specialists, All Other",110390.0,0,0,,,,,,,no_task_profile
+21-2099,"Religious Workers, All Other",12170.0,0,0,,,,,,,no_task_profile
+23-2099,"Legal Support Workers, All Other",47380.0,0,0,,,,,,,no_task_profile
+25-1069,"Social Sciences Teachers, Postsecondary, All Other",17540.0,0,0,,,,,,,no_task_profile
+25-1199,"Postsecondary Teachers, All Other",151530.0,0,0,,,,,,,no_task_profile
+25-3099,"Teachers and Instructors, All Other",125010.0,0,0,,,,,,,no_task_profile
+25-9099,"Educational Instruction and Library Workers, All Other",114640.0,0,0,,,,,,,no_task_profile
+27-1019,"Artists and Related Workers, All Other",7370.0,0,0,,,,,,,no_task_profile
+27-1029,"Designers, All Other",9680.0,0,0,,,,,,,no_task_profile
+27-2099,"Entertainers and Performers, Sports and Related Workers, All Other",15040.0,0,0,,,,,,,no_task_profile
+27-4015,Lighting Technicians,10130.0,0,0,,,,,,,no_task_profile
+27-4099,"Media and Communication Equipment Workers, All Other",13020.0,0,0,,,,,,,no_task_profile
+29-1029,"Dentists, All Other Specialists",5900.0,0,0,,,,,,,no_task_profile
+33-1099,"First-Line Supervisors of Protective Service Workers, All Other",20460.0,0,0,,,,,,,no_task_profile
+35-2019,"Cooks, All Other",23590.0,0,0,,,,,,,no_task_profile
+35-9099,"Food Preparation and Serving Related Workers, All Other",89580.0,0,0,,,,,,,no_task_profile
+37-2019,"Building Cleaning Workers, All Other",16370.0,0,0,,,,,,,no_task_profile
+37-3019,"Grounds Maintenance Workers, All Other",13580.0,0,0,,,,,,,no_task_profile
+39-3019,"Gambling Service Workers, All Other",14920.0,0,0,,,,,,,no_task_profile
+39-3099,"Entertainment Attendants and Related Workers, All Other",8060.0,0,0,,,,,,,no_task_profile
+39-9099,"Personal Care and Service Workers, All Other",62390.0,0,0,,,,,,,no_task_profile
+41-9099,"Sales and Related Workers, All Other",99070.0,0,0,,,,,,,no_task_profile
+43-3099,"Financial Clerks, All Other",37030.0,0,0,,,,,,,no_task_profile
+43-4199,"Information and Record Clerks, All Other",143910.0,0,0,,,,,,,no_task_profile
+43-9199,"Office and Administrative Support Workers, All Other",195890.0,0,0,,,,,,,no_task_profile
+45-2099,"Agricultural Workers, All Other",4980.0,0,0,,,,,,,no_task_profile
+45-4029,"Logging Workers, All Other",2160.0,0,0,,,,,,,no_task_profile
+47-3019,"Helpers, Construction Trades, All Other",25510.0,0,0,,,,,,,no_task_profile
+47-5099,"Extraction Workers, All Other",6070.0,0,0,,,,,,,no_task_profile
+49-9069,"Precision Instrument and Equipment Repairers, All Other",9680.0,0,0,,,,,,,no_task_profile
+51-2099,Miscellaneous Assemblers and Fabricators,249980.208326,0,0,,,,,,,no_task_profile
+51-3099,"Food Processing Workers, All Other",57920.0,0,0,,,,,,,no_task_profile
+51-4199,"Metal Workers and Plastic Workers, All Other",20270.0,0,0,,,,,,,no_task_profile
+51-6099,"Textile, Apparel, and Furnishings Workers, All Other",14450.0,0,0,,,,,,,no_task_profile
+51-7099,"Woodworkers, All Other",6590.0,0,0,,,,,,,no_task_profile
+53-3099,"Motor Vehicle Operators, All Other",50330.0,0,0,,,,,,,no_task_profile
+53-4099,"Rail Transportation Workers, All Other",1520.0,0,0,,,,,,,no_task_profile
+53-6032,Aircraft Service Attendants,27310.0,0,0,,,,,,,no_task_profile
+53-6099,"Transportation Workers, All Other",10960.0,0,0,,,,,,,no_task_profile
+53-7199,"Material Moving Workers, All Other",25190.0,0,0,,,,,,,no_task_profile

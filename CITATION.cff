@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "A Labor Market Stress Test for Triaging and Training Displaced Workers in the AI Era"
+message: >-
+  If you use this replication code, please cite the accompanying manuscript
+  using the metadata below.
+type: software
+authors:
+  - given-names: Adhithiya Narayanan
+    family-names: Balamurugan
+    email: adhithiya.balamurugan@gmail.com
+    orcid: "https://orcid.org/0009-0006-5135-7570"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-09"
+keywords:
+  - artificial intelligence
+  - labor displacement
+  - labor market stress test
+  - workforce adjustment assistance
+  - commuting zones
+  - labor market congestion
+  - WIOA training lists
+abstract: >-
+  Replication package for a three-stage labor market stress test
+  (displacement, occupational transition, and local absorption) covering 782
+  detailed OEWS occupations across 584 U.S. commuting zones to guide
+  dislocated-worker triage and retraining.
+preferred-citation:
+  type: article
+  title: "A Labor Market Stress Test for Triaging and Training Displaced Workers in the AI Era"
+  authors:
+    - given-names: Adhithiya Narayanan
+      family-names: Balamurugan
+      orcid: "https://orcid.org/0009-0006-5135-7570"
+  year: 2026
+  notes: "Working paper."

@@ -1,0 +1,29 @@
+oews_soc,oews_title,oews_o_group,oews_national_employment,onet_soc,onet_title,onet_soc_base,match_type
+13-1020,Buyers and Purchasing Agents,detailed,486900.0,13-1021.00,"Buyers and Purchasing Agents, Farm Products",13-1021,manual_review
+13-1020,Buyers and Purchasing Agents,detailed,486900.0,13-1022.00,"Wholesale and Retail Buyers, Except Farm Products",13-1022,manual_review
+13-1020,Buyers and Purchasing Agents,detailed,486900.0,13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",13-1023,manual_review
+13-2020,Property Appraisers and Assessors,detailed,59070.0,13-2022.00,Appraisers of Personal and Business Property,13-2022,manual_review
+13-2020,Property Appraisers and Assessors,detailed,59070.0,13-2023.00,Appraisers and Assessors of Real Estate,13-2023,manual_review
+21-1018,"Substance Abuse, Behavioral Disorder, and Mental Health Counselors",detailed,440380.0,21-1011.00,Substance Abuse and Behavioral Disorder Counselors,21-1011,manual_review
+21-1018,"Substance Abuse, Behavioral Disorder, and Mental Health Counselors",detailed,440380.0,21-1014.00,Mental Health Counselors,21-1014,manual_review
+25-2052,"Special Education Teachers, Kindergarten and Elementary School",detailed,231570.0,25-2055.00,"Special Education Teachers, Kindergarten",25-2055,manual_review
+25-2052,"Special Education Teachers, Kindergarten and Elementary School",detailed,231570.0,25-2056.00,"Special Education Teachers, Elementary School",25-2056,manual_review
+25-9045,"Teaching Assistants, Except Postsecondary",detailed,1375300.0,25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",25-9042,manual_review
+25-9045,"Teaching Assistants, Except Postsecondary",detailed,1375300.0,25-9043.00,"Teaching Assistants, Special Education",25-9043,manual_review
+25-9045,"Teaching Assistants, Except Postsecondary",detailed,1375300.0,25-9049.00,"Teaching Assistants, All Other",25-9049,manual_review
+29-2010,Clinical Laboratory Technologists and Technicians,detailed,343040.0,29-2011.00,Medical and Clinical Laboratory Technologists,29-2011,manual_review
+29-2010,Clinical Laboratory Technologists and Technicians,detailed,343040.0,29-2012.00,Medical and Clinical Laboratory Technicians,29-2012,manual_review
+31-1120,Home Health and Personal Care Aides,detailed,3988140.0,31-1121.00,Home Health Aides,31-1121,manual_review
+31-1120,Home Health and Personal Care Aides,detailed,3988140.0,31-1122.00,Personal Care Aides,31-1122,manual_review
+39-7010,Tour and Travel Guides,detailed,49010.0,39-7011.00,Tour Guides and Escorts,39-7011,manual_review
+39-7010,Tour and Travel Guides,detailed,49010.0,39-7012.00,Travel Guides,39-7012,manual_review
+47-4090,Miscellaneous Construction and Related Workers,detailed,33530.0,47-4091.00,Segmental Pavers,47-4091,manual_review
+47-4090,Miscellaneous Construction and Related Workers,detailed,33530.0,47-4099.00,"Construction and Related Workers, All Other",47-4099,manual_review
+51-2028,"Electrical, Electronic, and Electromechanical Assemblers, Except Coil Winders, Tapers, and Finishers",detailed,261140.0,51-2022.00,Electrical and Electronic Equipment Assemblers,51-2022,manual_review
+51-2028,"Electrical, Electronic, and Electromechanical Assemblers, Except Coil Winders, Tapers, and Finishers",detailed,261140.0,51-2023.00,Electromechanical Equipment Assemblers,51-2023,manual_review
+51-2090,Miscellaneous Assemblers and Fabricators,detailed,1457800.0,51-2092.00,Team Assemblers,51-2092,manual_review
+51-2090,Miscellaneous Assemblers and Fabricators,detailed,1457800.0,51-2099.00,"Assemblers and Fabricators, All Other",51-2099,manual_review
+53-1047,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",detailed,605510.0,53-1042.00,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",53-1042,manual_review
+53-1047,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",detailed,605510.0,53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,53-1043,manual_review
+53-1047,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",detailed,605510.0,53-1044.00,First-Line Supervisors of Passenger Attendants,53-1044,manual_review
+53-1047,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",detailed,605510.0,53-1049.00,"First-Line Supervisors of Transportation Workers, All Other",53-1049,manual_review

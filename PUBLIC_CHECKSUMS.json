@@ -1,0 +1,220 @@
+{
+  "contains_ipums_microdata": false,
+  "contains_lightcast_data": false,
+  "file_count": 53,
+  "files": {
+    ".gitignore": {
+      "bytes": 151,
+      "sha256": "7e6a8646e0feea63c1f5a85bb3d3a2a47b14e3e307975a366b546fe08a0f072a"
+    },
+    "CITATION.cff": {
+      "bytes": 1241,
+      "sha256": "9834e7558bfca13dbce20f39e6123ffd4770ecb22da47a3d9b2648051378dc2b"
+    },
+    "LICENSE": {
+      "bytes": 1401,
+      "sha256": "1cea0d9561a4a4254e105c8de1446d9d112b4bf329a5d0fb597ddce2bec3ab7c"
+    },
+    "README.md": {
+      "bytes": 5394,
+      "sha256": "fdff8ce1d44183aeef311ced18d8b98a95dda113d56a83852eba8ab92500e145"
+    },
+    "data/crosswalks/census_city_to_cz_crosswalk.csv": {
+      "bytes": 9645169,
+      "sha256": "22a763c37387e7aca4e16a68a400fd658ca91c983d26afb842332e2e32b05d50"
+    },
+    "data/crosswalks/census_msc_crosswalk.csv": {
+      "bytes": 30280,
+      "sha256": "fad149f20913abefa0317c2cf8a94e05c96346857785737fdd275d1d02d7bb17"
+    },
+    "data/crosswalks/county_geo_crosswalk.csv": {
+      "bytes": 170611,
+      "sha256": "25728746e2b7e53de22536b550c957b3e80a4a6ab4fb275eede6515f0c2711ee"
+    },
+    "data/crosswalks/cz_definitions.csv": {
+      "bytes": 118965,
+      "sha256": "1c41272100442d5f537bffb194a08e46e307f19672c4d8d11b6e6189f56dfb48"
+    },
+    "data/crosswalks/cz_soc_employment_584x782.csv": {
+      "bytes": 7578827,
+      "sha256": "7feb38f48448259a8e9df27aaa5c4befd6a63ca7e0acef1872eca4006cb3d320"
+    },
+    "data/crosswalks/licensed_soc_bridge.csv": {
+      "bytes": 79739,
+      "sha256": "76947e241aa91ffa56d82c4ac247a82ff1cb19ecbb3dff5372ad2ca27a8f259a"
+    },
+    "data/crosswalks/manual_mappings/oews_sipp_manual_mappings.csv": {
+      "bytes": 10154,
+      "sha256": "0ab7a8297f662d039d8bcea156f7f4e359e968954139fe618cbf0b15096c3df8"
+    },
+    "data/crosswalks/manual_mappings/onet_oews_manual_mappings.csv": {
+      "bytes": 4615,
+      "sha256": "d273dfd15f3d6ae7cbc9d958fad301eaa1cd93e893ddfceb325a9b907ab5a8c3"
+    },
+    "data/crosswalks/occupation_bridge.csv": {
+      "bytes": 213130,
+      "sha256": "a48388e6beaee51976afcc2c498e9db00611a7058a17cf50abd454e9862715da"
+    },
+    "data/crosswalks/occupation_propensity.csv": {
+      "bytes": 91176,
+      "sha256": "c608a0c04acff9b1b21b869c63e5fd3814a3a5f92c9aa40cb05a33ab36d89de9"
+    },
+    "data/crosswalks/route_economic_covariates.csv": {
+      "bytes": 92057,
+      "sha256": "c9ad84a047a59d73457e75e02985482c68831633927ef56d183233d8fbe044e1"
+    },
+    "data/crosswalks/soc_exposure_and_attrition.csv": {
+      "bytes": 547315,
+      "sha256": "bb888d0ee544514ccb4866e3f86ca213c2eed75171b14186236d0202e1da0553"
+    },
+    "data/crosswalks/task_savings_inputs.csv": {
+      "bytes": 13383828,
+      "sha256": "db366341003ab5d96b557c0cde251b9b28c5962ff961991988207f04cc7ecd47"
+    },
+    "pyproject.toml": {
+      "bytes": 1306,
+      "sha256": "60c8b7db98182ac48ad25213df733936c143c1a4a6a15adf8e1d190569c0594a"
+    },
+    "requirements.lock": {
+      "bytes": 371,
+      "sha256": "d5983b2e250af0f362b2818c6ebdf8b47fbc355ac7d15df2b0f2b2a3d504de7e"
+    },
+    "run_all.py": {
+      "bytes": 431,
+      "sha256": "4face6a281cc208d7cf1af332d4e9cf60a2d24ef60f8badf945dce8ce99b170c"
+    },
+    "scripts/build_public_crosswalks.py": {
+      "bytes": 1418,
+      "sha256": "8b316c5c399aaa1af44dac5797ed77fdc8ff1db90b2d0d0ced21d6d85655f940"
+    },
+    "scripts/download_public_data.py": {
+      "bytes": 8508,
+      "sha256": "96a2e51f81a703af0a10756560fc452f51f3cccddeb448d4301f4072f96848e6"
+    },
+    "scripts/generate_lightcast_stubs.py": {
+      "bytes": 21135,
+      "sha256": "b189d0d982803875d39840d4e4a5788f484f0c267098fb471ee421ee22167d0c"
+    },
+    "scripts/lightcast_queries/README_LIGHTCAST_ACCESS.md": {
+      "bytes": 4201,
+      "sha256": "36d5ae641cbb6df7df94b47511cf48325fadf6556b42d3e59cdfd9cc9aedb07e"
+    },
+    "scripts/lightcast_queries/acquire_lightcast.py": {
+      "bytes": 17327,
+      "sha256": "65e148a06c8075185cafb4e532807139a29afee501202d72f0cb697d8d82762b"
+    },
+    "scripts/lightcast_queries/acquire_monthly_flows.py": {
+      "bytes": 9759,
+      "sha256": "610cad2463a2e65513b3e057411b920f8c90e0b771e6faa4def4f988efb4a83f"
+    },
+    "scripts/lightcast_queries/acquire_recent_county_postings.py": {
+      "bytes": 8609,
+      "sha256": "e7c067d38f25b9ad466aa2802ebc9196c16b2f82b82258611b123aa08d0052b2"
+    },
+    "scripts/lightcast_queries/build_city_monthly_endings_v2.py": {
+      "bytes": 26042,
+      "sha256": "083d0a415670ab5b0376a445c3ca82d4bae250017910c34c0ac75033a3236c04"
+    },
+    "scripts/lightcast_queries/build_lightcast_cohort.py": {
+      "bytes": 22503,
+      "sha256": "3e7d779f3ec83788f9dff922c789930d3e5abc359dce1125147471cd01ad9406"
+    },
+    "scripts/lightcast_queries/build_lightcast_thesis.py": {
+      "bytes": 27439,
+      "sha256": "5e0df99eeae86e1a96a60bd4de370da8c232c6e39ed3951aa8680327f38e35c6"
+    },
+    "scripts/lightcast_queries/fit_gap_recovery_routes.py": {
+      "bytes": 33940,
+      "sha256": "697b20a631995f1dfc02aeea3c33366142fb19fb306f6f0c2257d9b3f8ce7eb9"
+    },
+    "scripts/lightcast_queries/fit_lightcast_routes.py": {
+      "bytes": 2742,
+      "sha256": "796ff640196be84c5f397339f9fd99aa4946ddf19035e5d7b6bfaba859bfe97c"
+    },
+    "scripts/run_custom_scenario.py": {
+      "bytes": 5753,
+      "sha256": "3fb67624deb9ad99cc833d607d348ca8edd05110e07ecfbee4960be2f0b3a0d0"
+    },
+    "src/__init__.py": {
+      "bytes": 306,
+      "sha256": "a5bc6ffb82f87432a031966ceb162cbf4a5e3c056c82726be5e70d987c01f9da"
+    },
+    "src/__main__.py": {
+      "bytes": 1155,
+      "sha256": "ffcba27161a8cea3c6ffd2a940d365f5b59e6fa2d4d72a7991b1a6d88a8c755d"
+    },
+    "src/common/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/common/lightcast_geo.py": {
+      "bytes": 6062,
+      "sha256": "4ab3f70125c67eb9c7f771271a0c1b235cfa08b5225090d825219574739736ca"
+    },
+    "src/common/map_geometry.py": {
+      "bytes": 5894,
+      "sha256": "76763b471383652690f7cc6497248c12c391b5666defeeb385587251c838f09b"
+    },
+    "src/common/weighting.py": {
+      "bytes": 4214,
+      "sha256": "fc180d93e1cb7f216c6bc5274253c315fd79509dbf3f3077837b562415086608"
+    },
+    "src/lmss/__init__.py": {
+      "bytes": 76,
+      "sha256": "b76d54e9c9fc12f7b3645984ff02d57f5d4c187674becce3d5d6163ffe93b1d9"
+    },
+    "src/lmss/build_figures.py": {
+      "bytes": 77970,
+      "sha256": "50f77cd1c8371b008f3b6f73e3e44a3daeb3a00c9048c730ca321fac2ac1bdf9"
+    },
+    "src/lmss/independent_audit.py": {
+      "bytes": 47013,
+      "sha256": "9fca8605b5d21767d2594214ba8314b53122cae9107d866c40fbd6f8a7934f27"
+    },
+    "src/lmss/paths.py": {
+      "bytes": 3734,
+      "sha256": "686b6901f230715d16817219d7838efa02c2c36065caba3d5c65c53819d16828"
+    },
+    "src/lmss/referee_robustness_checks.py": {
+      "bytes": 48987,
+      "sha256": "201d2af03ef2a5c62ef6b870281d985cf62e453b56f9b6866c1877f15fe683c4"
+    },
+    "src/lmss/run_all.py": {
+      "bytes": 3908,
+      "sha256": "421e2af0a49d1f5bae6990aab157d1ca2af1ae3f8998908f182d7a024c4dd616"
+    },
+    "src/lmss/stage1_displacement.py": {
+      "bytes": 55506,
+      "sha256": "b90c47a420441f1f0f7d2bf7cc8529c913e4d50099f74bed7a1a9cca3017c583"
+    },
+    "src/lmss/stage2_transitions.py": {
+      "bytes": 18888,
+      "sha256": "fd7655feb330dc9f27faa7c6d4075e9baf8ab008349dd0b5ebd9b978a9321f5c"
+    },
+    "src/lmss/stage3_absorption.py": {
+      "bytes": 70194,
+      "sha256": "b9d182050d75fddfabc6e99427eb925f86a8d798c0b9725dbaaeda67358dee38"
+    },
+    "src/lmss/stage4_validation_and_manning.py": {
+      "bytes": 58629,
+      "sha256": "9e0c1c874f7913e168b3b62f4637005fa6f9ff7a3216a8371f9292637aa0ed72"
+    },
+    "src/lmss/stage4b_wioa_shortlist_benchmark.py": {
+      "bytes": 66258,
+      "sha256": "0f2cc9ecacf3007958afc827b624cb6b541d6c030a0e9b9e45a88768c042a100"
+    },
+    "src/lmss/stage4c_lightcast_2023_2025_validation.py": {
+      "bytes": 19066,
+      "sha256": "450c1f7a799e726796bfa238af5175f9e5ed037660049c9dbf6b855016344d85"
+    },
+    "src/lmss/stage5_distributional_wealth_audit.py": {
+      "bytes": 11243,
+      "sha256": "d67411f6dbc906ac3007dabf8b50004ae222b2cfca5ab705be0eb7069bc2bedf"
+    },
+    "tests/test_pipeline_smoke.py": {
+      "bytes": 1658,
+      "sha256": "4963aec76e6dcd55639dfda5c354c877aae16b0b63b37a848c174d7efb216e7d"
+    }
+  },
+  "package": "labor-market-stress-test"
+}

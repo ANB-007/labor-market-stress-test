@@ -1,0 +1,57 @@
+oews_soc,oews_title,oews_o_group,oews_national_employment,sipp_occ_code,sipp_soc_code,sipp_title,match_type,mapping_note
+13-1020,Buyers and Purchasing Agents,detailed,486900.0,0510,13-1021,"Buyers and purchasing agents, farm products",modified_sipp,Part of Modified SIPP 05MM
+13-1020,Buyers and Purchasing Agents,detailed,486900.0,0520,13-1022,"Wholesale and retail buyers, except farm products",modified_sipp,Part of Modified SIPP 05MM
+13-1020,Buyers and Purchasing Agents,detailed,486900.0,0530,13-1023,"Purchasing agents, except wholesale, retail, and farm products",modified_sipp,Part of Modified SIPP 05MM
+21-1018,"Substance Abuse, Behavioral Disorder, and Mental Health Counselors",detailed,440380.0,2001,21-1011,Substance abuse and behavioral disorder counselors,modified_sipp,Part of Modified SIPP 200M
+21-1018,"Substance Abuse, Behavioral Disorder, and Mental Health Counselors",detailed,440380.0,2004,21-1014,Mental health counselors,modified_sipp,Part of Modified SIPP 200M
+25-1011,"Business Teachers, Postsecondary",detailed,81780.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1021,"Computer Science Teachers, Postsecondary",detailed,36240.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1022,"Mathematical Science Teachers, Postsecondary",detailed,48820.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1031,"Architecture Teachers, Postsecondary",detailed,9120.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1032,"Engineering Teachers, Postsecondary",detailed,39910.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1041,"Agricultural Sciences Teachers, Postsecondary",detailed,8700.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1042,"Biological Science Teachers, Postsecondary",detailed,53250.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1043,"Forestry and Conservation Science Teachers, Postsecondary",detailed,1310.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1051,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",detailed,11480.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1052,"Chemistry Teachers, Postsecondary",detailed,20390.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1053,"Environmental Science Teachers, Postsecondary",detailed,7130.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1054,"Physics Teachers, Postsecondary",detailed,13590.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1061,"Anthropology and Archeology Teachers, Postsecondary",detailed,5260.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",detailed,11430.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1063,"Economics Teachers, Postsecondary",detailed,12420.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1064,"Geography Teachers, Postsecondary",detailed,3290.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1065,"Political Science Teachers, Postsecondary",detailed,17170.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1066,"Psychology Teachers, Postsecondary",detailed,41610.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1067,"Sociology Teachers, Postsecondary",detailed,12380.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1069,"Social Sciences Teachers, Postsecondary, All Other",detailed,17540.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1071,"Health Specialties Teachers, Postsecondary",detailed,229720.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1072,"Nursing Instructors and Teachers, Postsecondary",detailed,74250.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1081,"Education Teachers, Postsecondary",detailed,59090.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1082,"Library Science Teachers, Postsecondary",detailed,4100.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1111,"Criminal Justice and Law Enforcement Teachers, Postsecondary",detailed,13560.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1112,"Law Teachers, Postsecondary",detailed,22800.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1113,"Social Work Teachers, Postsecondary",detailed,13350.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1121,"Art, Drama, and Music Teachers, Postsecondary",detailed,97890.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1122,"Communications Teachers, Postsecondary",detailed,29260.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1123,"English Language and Literature Teachers, Postsecondary",detailed,59590.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1124,"Foreign Language and Literature Teachers, Postsecondary",detailed,21170.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1125,"History Teachers, Postsecondary",detailed,19860.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1126,"Philosophy and Religion Teachers, Postsecondary",detailed,20840.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1192,"Family and Consumer Sciences Teachers, Postsecondary",detailed,2630.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1193,"Recreation and Fitness Studies Teachers, Postsecondary",detailed,12680.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1194,"Career/Technical Education Teachers, Postsecondary",detailed,111150.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+25-1199,"Postsecondary Teachers, All Other",detailed,151530.0,2205,25-1000,Postsecondary teachers,manual_review,SIPP has broad postsecondary teachers aggregate
+29-9021,Health Information Technologists and Medical Registrars,detailed,37620.0,3550,29-9000,Other healthcare practitioners and technical occupations,manual_review,SIPP has broad healthcare practitioner/technical aggregate
+29-9091,Athletic Trainers,detailed,28950.0,3550,29-9000,Other healthcare practitioners and technical occupations,manual_review,SIPP has broad healthcare practitioner/technical aggregate
+29-9092,Genetic Counselors,detailed,3510.0,3550,29-9000,Other healthcare practitioners and technical occupations,manual_review,SIPP has broad healthcare practitioner/technical aggregate
+29-9093,Surgical Assistants,detailed,22860.0,3550,29-9000,Other healthcare practitioners and technical occupations,manual_review,SIPP has broad healthcare practitioner/technical aggregate
+29-9099,"Healthcare Practitioners and Technical Workers, All Other",detailed,36970.0,3550,29-9000,Other healthcare practitioners and technical occupations,manual_review,SIPP has broad healthcare practitioner/technical aggregate
+31-1120,Home Health and Personal Care Aides,detailed,3988140.0,3601,31-1121,Home health aides,modified_sipp,Part of Modified SIPP 36MM
+31-1120,Home Health and Personal Care Aides,detailed,3988140.0,3602,31-1122,Personal care aides,modified_sipp,Part of Modified SIPP 36MM
+39-1013,First-Line Supervisors of Gambling Services Workers,detailed,25530.0,4330,39-1000,Supervisors of personal care and service workers,manual_review,SIPP has broad personal care/service supervisor aggregate
+39-1014,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",detailed,92830.0,4330,39-1000,Supervisors of personal care and service workers,manual_review,SIPP has broad personal care/service supervisor aggregate
+39-1022,First-Line Supervisors of Personal Service Workers,detailed,107060.0,4330,39-1000,Supervisors of personal care and service workers,manual_review,SIPP has broad personal care/service supervisor aggregate
+49-9095,Manufactured Building and Mobile Home Installers,detailed,2610.0,7640,49-90XX,"Other installation, maintenance, and repair workers",manual_review,SIPP has broad installation/maintenance/repair aggregate (49-90XX)
+51-2090,Miscellaneous Assemblers and Fabricators,detailed,1457800.0,7750,51-20XX,Other assemblers and fabricators,manual_review,SIPP has broad assemblers/fabricators aggregate (51-20XX)
+53-1041,Aircraft Cargo Handling Supervisors,detailed,10160.0,9005,53-1000,Supervisors of transportation and material moving workers,manual_review,SIPP has broad transportation/material-moving supervisor aggregate
+53-1047,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",detailed,605510.0,9005,53-1000,Supervisors of transportation and material moving workers,manual_review,SIPP has broad transportation/material-moving supervisor aggregate

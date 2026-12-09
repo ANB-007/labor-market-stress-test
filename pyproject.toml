@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "labor-market-stress-test"
+version = "1.0.0"
+description = "Labor Market Stress Test (LMSS): displacement, transition, absorption, triage, and retraining pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "Adhithiya Narayanan Balamurugan", email = "adhithiya.balamurugan@gmail.com" },
+]
+keywords = [
+  "artificial-intelligence", "labor-displacement", "labor-market-stress-test",
+  "adjustment-assistance", "commuting-zones", "out-of-sample-validation",
+]
+
+dependencies = [
+  "pandas==2.3.3",
+  "numpy==2.2.6",
+  "scipy==1.15.3",
+  "pyarrow==25.0.1",
+  "openpyxl==3.1.5",
+  "matplotlib==3.10.9",
+  "geopandas==1.1.3",
+  "shapely==2.1.2",
+]
+
+[project.optional-dependencies]
+upstream = [
+  "threadpoolctl==3.6.0",
+  "statsmodels==0.14.6",
+  "xlrd==2.0.2",
+  "pyreadstat==1.3.5",
+  "sentence-transformers==5.5.1",
+  "zstandard>=0.22.0",
+]
+lightcast = [
+  "snowflake-connector-python==4.8.0",
+  "duckdb==1.5.6",
+  "threadpoolctl==3.6.0",
+]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.urls]
+Repository = "https://github.com/ANB-007/labor-market-stress-test"
+Issues = "https://github.com/ANB-007/labor-market-stress-test/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]

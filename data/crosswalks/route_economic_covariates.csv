@@ -1,0 +1,833 @@
+soc_code,Typical education needed for entry,education_level,national_employment,annual_mean_wage,wage_statistic,economic_supported
+11-1011,Bachelor's degree,5,211850.0,262930.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-1021,Bachelor's degree,5,3584420.0,133120.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-1031,Bachelor's degree,5,26510.0,67390.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-2011,Bachelor's degree,5,21100.0,149270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-2021,Bachelor's degree,5,384980.0,171520.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-2022,Bachelor's degree,5,603710.0,160930.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-2032,Bachelor's degree,5,76060.0,163520.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-2033,Bachelor's degree,5,36920.0,137290.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-3012,Bachelor's degree,5,254140.0,126030.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-3013,Bachelor's degree,5,141090.0,114520.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-3021,Bachelor's degree,5,645970.0,187990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-3031,Bachelor's degree,5,818620.0,180470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-3051,Bachelor's degree,5,234380.0,129180.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-3061,Bachelor's degree,5,81240.0,150630.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-3071,High school diploma or equivalent,1,213000.0,116010.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-3111,Bachelor's degree,5,20070.0,156230.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-3121,Bachelor's degree,5,215520.0,160480.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-3131,Bachelor's degree,5,44960.0,140590.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9013,High school diploma or equivalent,1,5910.0,97240.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9021,Bachelor's degree,5,348330.0,119660.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9031,Bachelor's degree,5,71620.0,62640.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9032,Master's degree,6,319630.0,113360.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9033,Master's degree,6,176420.0,124450.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9039,Bachelor's degree,5,53330.0,99460.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9041,Bachelor's degree,5,210340.0,175710.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9051,High school diploma or equivalent,1,244230.0,72370.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9071,High school diploma or equivalent,1,4620.0,102480.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9072,Bachelor's degree,5,36700.0,87060.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9081,High school diploma or equivalent,1,41350.0,77460.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9111,Bachelor's degree,5,565840.0,137730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9121,Bachelor's degree,5,100870.0,173500.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9131,High school diploma or equivalent,1,13810.0,93760.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9141,High school diploma or equivalent,1,296640.0,82720.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9151,Bachelor's degree,5,195490.0,86100.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9161,Bachelor's degree,5,12570.0,97700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9171,Associate's degree,4,13120.0,85650.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9179,High school diploma or equivalent,1,10490.0,70620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+11-9199,Bachelor's degree,5,630980.0,149890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1011,Bachelor's degree,5,14220.0,165600.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1020,Bachelor's degree,5,486900.0,81720.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1031,High school diploma or equivalent,1,305020.0,78770.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1032,Postsecondary nondegree award,3,7790.0,77050.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1041,Bachelor's degree,5,397770.0,84980.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1051,Bachelor's degree,5,219530.0,83160.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1071,Bachelor's degree,5,917460.0,79730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1074,No formal educational credential,0,410.0,51910.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1075,Bachelor's degree,5,64590.0,97130.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1081,Bachelor's degree,5,235640.0,87600.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1082,Bachelor's degree,5,1006160.0,108100.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1111,Bachelor's degree,5,893900.0,114710.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1121,Bachelor's degree,5,134670.0,65090.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1131,Bachelor's degree,5,105930.0,73130.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1141,Bachelor's degree,5,102370.0,82920.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1151,Bachelor's degree,5,436610.0,73760.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1161,Bachelor's degree,5,861140.0,86480.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-1199,Bachelor's degree,5,1128200.0,92380.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2011,Bachelor's degree,5,1448290.0,93520.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2020,Bachelor's degree,5,59070.0,77160.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2031,Bachelor's degree,5,47170.0,93920.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2041,Bachelor's degree,5,67370.0,98040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2051,Bachelor's degree,5,340580.0,116490.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2052,Bachelor's degree,5,270480.0,160210.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2053,Bachelor's degree,5,107820.0,90830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2054,Bachelor's degree,5,56320.0,119930.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2061,Bachelor's degree,5,62830.0,103650.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2071,Bachelor's degree,5,28110.0,55890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2072,Bachelor's degree,5,290530.0,86020.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2081,Bachelor's degree,5,53530.0,67570.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2082,High school diploma or equivalent,1,73570.0,58860.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+13-2099,Bachelor's degree,5,127450.0,93890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1211,Bachelor's degree,5,497800.0,111960.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1212,Bachelor's degree,5,179430.0,127730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1221,Master's degree,6,38480.0,152310.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1231,Associate's degree,4,146450.0,79610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1232,"Some college, no degree",2,697210.0,64990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1241,Bachelor's degree,5,177010.0,135890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1242,Bachelor's degree,5,73180.0,107440.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1243,Bachelor's degree,5,64770.0,142620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1244,Bachelor's degree,5,318570.0,101190.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1251,Bachelor's degree,5,109870.0,103640.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1252,Bachelor's degree,5,1654440.0,144570.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1253,Bachelor's degree,5,199800.0,110260.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1254,Bachelor's degree,5,78860.0,98790.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1255,Bachelor's degree,5,111400.0,111450.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-1299,Bachelor's degree,5,439380.0,116700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-2011,Bachelor's degree,5,28340.0,134990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-2021,Master's degree,6,2220.0,122520.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-2031,Bachelor's degree,5,107760.0,99120.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-2041,Master's degree,6,29800.0,112330.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-2051,Bachelor's degree,5,233440.0,124590.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+15-2099,Bachelor's degree,5,4660.0,84700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-1011,Bachelor's degree,5,111140.0,103390.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-1012,Bachelor's degree,5,19580.0,88000.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-1021,Bachelor's degree,5,12790.0,82860.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-1022,Bachelor's degree,5,53080.0,76730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2011,Bachelor's degree,5,68440.0,141180.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2021,Bachelor's degree,5,1680.0,84240.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2031,Bachelor's degree,5,21860.0,115020.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2041,Bachelor's degree,5,20330.0,128430.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2051,Bachelor's degree,5,355410.0,107050.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2061,Bachelor's degree,5,75710.0,156770.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2071,Bachelor's degree,5,188790.0,120980.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2072,Bachelor's degree,5,93940.0,132500.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2081,Bachelor's degree,5,37950.0,110570.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2111,Bachelor's degree,5,23220.0,113770.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2112,Bachelor's degree,5,350230.0,107900.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2121,Bachelor's degree,5,8440.0,116680.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2131,Bachelor's degree,5,22770.0,116380.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2141,Bachelor's degree,5,286760.0,110080.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2151,Bachelor's degree,5,6770.0,108940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2161,Bachelor's degree,5,14740.0,134980.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2171,Bachelor's degree,5,18970.0,153560.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-2199,Bachelor's degree,5,150750.0,121720.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3011,Associate's degree,4,109550.0,68860.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3012,Associate's degree,4,20020.0,77960.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3013,Associate's degree,4,39900.0,74040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3019,Associate's degree,4,16010.0,66530.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3021,Associate's degree,4,9060.0,86330.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3022,Associate's degree,4,62130.0,68450.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3023,Associate's degree,4,92710.0,78580.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3024,Associate's degree,4,14680.0,75710.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3025,Associate's degree,4,12500.0,63070.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3026,Associate's degree,4,73410.0,69780.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3027,Associate's degree,4,37450.0,72450.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3028,Associate's degree,4,15320.0,71080.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3029,Associate's degree,4,64410.0,79740.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+17-3031,High school diploma or equivalent,1,56720.0,56890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1011,Bachelor's degree,5,2470.0,104970.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1012,Bachelor's degree,5,14370.0,92190.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1013,Bachelor's degree,5,16600.0,83040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1021,Doctoral or professional degree,7,34520.0,115570.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1022,Bachelor's degree,5,19760.0,95200.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1023,Bachelor's degree,5,16920.0,77920.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1029,Bachelor's degree,5,59710.0,100440.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1031,Bachelor's degree,5,25590.0,74310.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1032,Bachelor's degree,5,9650.0,74670.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1041,Master's degree,6,11460.0,94160.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1042,Doctoral or professional degree,7,156300.0,112690.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-1099,Bachelor's degree,5,7320.0,101940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-2011,Doctoral or professional degree,7,1560.0,134430.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-2012,Doctoral or professional degree,7,21340.0,166000.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-2021,Bachelor's degree,5,8780.0,103980.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-2031,Bachelor's degree,5,83250.0,95940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-2032,Bachelor's degree,5,8330.0,111410.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-2041,Bachelor's degree,5,84930.0,88640.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-2042,Bachelor's degree,5,22510.0,111310.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-2043,Bachelor's degree,5,5720.0,98130.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-2099,Bachelor's degree,5,22580.0,123070.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3011,Master's degree,6,15880.0,130910.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3022,Master's degree,6,7720.0,73470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3032,Master's degree,6,1050.0,134400.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3033,Doctoral or professional degree,7,72190.0,106850.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3034,Master's degree,6,63830.0,93610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3039,Master's degree,6,17790.0,111340.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3041,Master's degree,6,2950.0,111670.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3051,Master's degree,6,43040.0,89730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3091,Master's degree,6,8070.0,71070.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3092,Bachelor's degree,5,1380.0,98160.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3093,Master's degree,6,3140.0,78470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3094,Master's degree,6,5950.0,137600.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-3099,Bachelor's degree,5,36970.0,106440.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4012,Associate's degree,4,14340.0,49680.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4013,Associate's degree,4,14200.0,54400.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4021,Bachelor's degree,5,76190.0,58020.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4031,Associate's degree,4,55640.0,61300.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4042,Associate's degree,4,39390.0,56770.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4043,Associate's degree,4,9710.0,58220.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4044,Associate's degree,4,2940.0,64410.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4051,Associate's degree,4,5990.0,100730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4061,Bachelor's degree,5,32940.0,63560.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4071,Associate's degree,4,31080.0,56660.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4092,Bachelor's degree,5,19450.0,75260.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-4099,Associate's degree,4,71400.0,64640.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-5011,Bachelor's degree,5,128430.0,88660.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+19-5012,High school diploma or equivalent,1,31450.0,63800.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1012,Master's degree,6,342350.0,71520.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1013,Master's degree,6,65870.0,72720.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1015,Master's degree,6,88930.0,51260.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1018,Master's degree,6,440380.0,65100.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1019,Master's degree,6,33340.0,58070.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1021,Bachelor's degree,5,382960.0,62920.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1022,Master's degree,6,185940.0,72030.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1023,Master's degree,6,125910.0,68290.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1029,Bachelor's degree,5,64940.0,74680.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1091,Bachelor's degree,5,65150.0,71700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1092,Bachelor's degree,5,86820.0,71530.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1093,High school diploma or equivalent,1,424220.0,47090.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1094,High school diploma or equivalent,1,60730.0,55970.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-1099,Bachelor's degree,5,110390.0,58360.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-2011,Bachelor's degree,5,58080.0,67160.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-2021,Bachelor's degree,5,21460.0,65040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+21-2099,Bachelor's degree,5,12170.0,49830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+23-1011,Doctoral or professional degree,7,747750.0,182760.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+23-1012,Doctoral or professional degree,7,13220.0,69850.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+23-1021,Doctoral or professional degree,7,16230.0,122620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+23-1022,Bachelor's degree,5,7860.0,91170.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+23-1023,Doctoral or professional degree,7,25580.0,143110.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+23-2011,Associate's degree,4,367220.0,66510.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+23-2093,High school diploma or equivalent,1,48170.0,59600.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+23-2099,Associate's degree,4,47380.0,86220.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1011,Doctoral or professional degree,7,81780.0,113840.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1021,Doctoral or professional degree,7,36240.0,105830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1022,Doctoral or professional degree,7,48820.0,92880.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1031,Doctoral or professional degree,7,9120.0,110360.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1032,Doctoral or professional degree,7,39910.0,119340.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1041,Doctoral or professional degree,7,8700.0,97790.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1042,Doctoral or professional degree,7,53250.0,101340.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1043,Doctoral or professional degree,7,1310.0,103780.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1051,Doctoral or professional degree,7,11480.0,112950.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1052,Doctoral or professional degree,7,20390.0,103030.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1053,Doctoral or professional degree,7,7130.0,100360.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1054,Doctoral or professional degree,7,13590.0,105460.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1061,Doctoral or professional degree,7,5260.0,102530.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1062,Doctoral or professional degree,7,11430.0,97350.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1063,Doctoral or professional degree,7,12420.0,133140.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1064,Doctoral or professional degree,7,3290.0,99020.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1065,Doctoral or professional degree,7,17170.0,105160.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1066,Doctoral or professional degree,7,41610.0,93530.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1067,Doctoral or professional degree,7,12380.0,97270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1069,Doctoral or professional degree,7,17540.0,92950.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1071,Doctoral or professional degree,7,229720.0,137900.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1072,Doctoral or professional degree,7,74250.0,87090.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1081,Doctoral or professional degree,7,59090.0,78500.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1082,Doctoral or professional degree,7,4100.0,84320.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1111,Doctoral or professional degree,7,13560.0,84820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1112,Doctoral or professional degree,7,22800.0,139950.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1113,Doctoral or professional degree,7,13350.0,81880.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1121,Master's degree,6,97890.0,102240.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1122,Doctoral or professional degree,7,29260.0,90340.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1123,Doctoral or professional degree,7,59590.0,90400.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1124,Doctoral or professional degree,7,21170.0,87670.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1125,Doctoral or professional degree,7,19860.0,93710.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1126,Doctoral or professional degree,7,20840.0,88210.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1192,Doctoral or professional degree,7,2630.0,84450.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1193,Doctoral or professional degree,7,12680.0,87980.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1194,Bachelor's degree,5,111150.0,68710.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-1199,Doctoral or professional degree,7,151530.0,94470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2011,Associate's degree,4,445080.0,41450.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2012,Bachelor's degree,5,114410.0,67020.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2021,Bachelor's degree,5,1393310.0,69790.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2022,Bachelor's degree,5,620370.0,70040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2023,Bachelor's degree,5,14200.0,68690.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2031,Bachelor's degree,5,1072540.0,73700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2032,Bachelor's degree,5,104450.0,70550.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2051,Bachelor's degree,5,28200.0,72610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2052,Bachelor's degree,5,231570.0,70150.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2057,Bachelor's degree,5,95330.0,72310.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2058,Bachelor's degree,5,162780.0,74610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-2059,Bachelor's degree,5,39350.0,74180.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-3011,Bachelor's degree,5,36260.0,64660.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-3021,High school diploma or equivalent,1,308520.0,53330.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-3031,Bachelor's degree,5,481300.0,44930.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-3041,"Some college, no degree",2,174660.0,47780.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-3099,Bachelor's degree,5,125010.0,71610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-4011,Master's degree,6,7050.0,67620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-4012,Master's degree,6,12280.0,70060.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-4013,Bachelor's degree,5,13070.0,53630.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-4022,Master's degree,6,131830.0,69180.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-4031,Postsecondary nondegree award,3,73770.0,43050.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-9021,Master's degree,6,10260.0,60470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-9031,Master's degree,6,210850.0,77600.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-9044,Bachelor's degree,5,155010.0,47560.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-9045,"Some college, no degree",2,1375300.0,35960.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+25-9099,Bachelor's degree,5,114640.0,55700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1011,Bachelor's degree,5,50370.0,128100.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1012,No formal educational credential,0,4370.0,45340.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1013,Bachelor's degree,5,10000.0,76450.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1014,Bachelor's degree,5,21280.0,110110.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1019,No formal educational credential,0,7370.0,79490.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1021,Bachelor's degree,5,30250.0,88000.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1022,Bachelor's degree,5,20910.0,122430.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1023,High school diploma or equivalent,1,40160.0,37700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1024,Bachelor's degree,5,214260.0,68610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1025,Bachelor's degree,5,69580.0,71430.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1026,High school diploma or equivalent,1,192480.0,40540.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1027,Bachelor's degree,5,10850.0,78450.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-1029,Bachelor's degree,5,9680.0,78000.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-2011,"Some college, no degree",2,38800.0,,OEWS_annual_mean_2024_all_ownership_cross_industry,False
+27-2012,Bachelor's degree,5,145270.0,114280.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-2021,No formal educational credential,0,14370.0,259750.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-2022,Bachelor's degree,5,250940.0,58910.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-2023,High school diploma or equivalent,1,15080.0,52800.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-2031,No formal educational credential,0,9060.0,,OEWS_annual_mean_2024_all_ownership_cross_industry,False
+27-2032,High school diploma or equivalent,1,3430.0,62020.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-2041,Bachelor's degree,5,12330.0,84230.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-2042,No formal educational credential,0,38350.0,,OEWS_annual_mean_2024_all_ownership_cross_industry,False
+27-2091,High school diploma or equivalent,1,8170.0,,OEWS_annual_mean_2024_all_ownership_cross_industry,False
+27-2099,No formal educational credential,0,15040.0,,OEWS_annual_mean_2024_all_ownership_cross_industry,False
+27-3011,Bachelor's degree,5,23880.0,80110.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-3023,Bachelor's degree,5,41550.0,106030.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-3031,Bachelor's degree,5,280590.0,80310.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-3041,Bachelor's degree,5,95480.0,85700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-3042,Bachelor's degree,5,55530.0,92330.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-3043,Bachelor's degree,5,47800.0,85780.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-3091,Bachelor's degree,5,53360.0,64950.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-3092,Postsecondary nondegree award,3,12630.0,74630.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-3099,High school diploma or equivalent,1,23590.0,84870.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-4011,Postsecondary nondegree award,3,70080.0,61370.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-4012,Associate's degree,4,21080.0,64220.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-4014,Postsecondary nondegree award,3,13050.0,79280.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-4015,Postsecondary nondegree award,3,10130.0,70000.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-4021,High school diploma or equivalent,1,51230.0,55650.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-4031,Bachelor's degree,5,24460.0,79870.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-4032,Bachelor's degree,5,28860.0,83530.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+27-4099,High school diploma or equivalent,1,13020.0,78350.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1011,Doctoral or professional degree,7,37630.0,91830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1021,Doctoral or professional degree,7,113490.0,196100.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1022,Doctoral or professional degree,7,5330.0,360240.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1023,Doctoral or professional degree,7,5150.0,254620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1024,Doctoral or professional degree,7,760.0,258660.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1029,Doctoral or professional degree,7,5900.0,246530.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1031,Bachelor's degree,5,76570.0,74770.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1041,Doctoral or professional degree,7,41890.0,140940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1051,Doctoral or professional degree,7,328870.0,137210.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1071,Master's degree,6,155540.0,136900.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1081,Doctoral or professional degree,7,9520.0,163960.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1122,Master's degree,6,152280.0,98240.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1123,Doctoral or professional degree,7,248630.0,102400.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1124,Associate's degree,4,18700.0,110820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1125,Bachelor's degree,5,15060.0,65350.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1126,Associate's degree,4,136420.0,84260.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1127,Master's degree,6,178790.0,95840.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1128,Bachelor's degree,5,8110.0,59620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1129,Bachelor's degree,5,19320.0,73800.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1131,Doctoral or professional degree,7,80630.0,140270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1141,Bachelor's degree,5,3282010.0,98430.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1151,Master's degree,6,50350.0,231700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1161,Master's degree,6,8280.0,128110.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1171,Master's degree,6,307390.0,132000.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1181,Doctoral or professional degree,7,14730.0,95320.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1211,Doctoral or professional degree,7,41890.0,336640.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1212,Doctoral or professional degree,7,18020.0,432490.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1213,Doctoral or professional degree,7,10080.0,347810.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1214,Doctoral or professional degree,7,33680.0,320700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1215,Doctoral or professional degree,7,107950.0,256830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1216,Doctoral or professional degree,7,66640.0,262710.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1217,Doctoral or professional degree,7,7700.0,286310.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1218,Doctoral or professional degree,7,19900.0,281130.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1221,Doctoral or professional degree,7,42960.0,222340.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1222,Doctoral or professional degree,7,11800.0,266020.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1223,Doctoral or professional degree,7,24800.0,269120.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1224,Doctoral or professional degree,7,26290.0,359820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1229,Doctoral or professional degree,7,315360.0,253470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1241,Doctoral or professional degree,7,12110.0,301500.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1242,Doctoral or professional degree,7,14160.0,365060.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1243,Doctoral or professional degree,7,1050.0,450810.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1249,Doctoral or professional degree,7,24080.0,371280.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1291,Master's degree,6,8440.0,89750.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1292,Associate's degree,4,219070.0,93890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-1299,Master's degree,6,30870.0,128680.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2010,Bachelor's degree,5,343040.0,65320.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2031,Associate's degree,4,61180.0,72890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2032,Associate's degree,4,86460.0,92550.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2033,Associate's degree,4,16960.0,99690.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2034,Associate's degree,4,223460.0,79760.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2035,Associate's degree,4,41530.0,91020.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2036,Bachelor's degree,5,3970.0,141420.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2042,Postsecondary nondegree award,3,177980.0,44790.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2043,Postsecondary nondegree award,3,99530.0,60610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2051,Associate's degree,4,29950.0,39560.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2052,High school diploma or equivalent,1,487920.0,44800.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2053,Postsecondary nondegree award,3,136300.0,45000.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2055,Postsecondary nondegree award,3,113890.0,65810.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2056,Associate's degree,4,131320.0,46280.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2057,Postsecondary nondegree award,3,76520.0,45360.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2061,Postsecondary nondegree award,3,632430.0,64150.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2072,Postsecondary nondegree award,3,187910.0,55970.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2081,High school diploma or equivalent,1,79690.0,49970.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2091,Master's degree,6,9930.0,81330.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2092,High school diploma or equivalent,1,10580.0,63930.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-2099,Postsecondary nondegree award,3,174060.0,56370.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-9021,Associate's degree,4,37620.0,73410.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-9091,Master's degree,6,28950.0,63960.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-9092,Master's degree,6,3510.0,102890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-9093,Postsecondary nondegree award,3,22860.0,67190.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+29-9099,Postsecondary nondegree award,3,36970.0,73200.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-1120,High school diploma or equivalent,1,3988140.0,34990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-1131,Postsecondary nondegree award,3,1388430.0,41270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-1132,High school diploma or equivalent,1,53020.0,40070.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-1133,High school diploma or equivalent,1,34900.0,43610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-2011,Associate's degree,4,47910.0,68540.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-2012,High school diploma or equivalent,1,5000.0,41850.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-2021,Associate's degree,4,108010.0,67160.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-2022,High school diploma or equivalent,1,44010.0,35510.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-9011,Postsecondary nondegree award,3,96040.0,63430.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-9091,Postsecondary nondegree award,3,375430.0,48860.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-9092,Postsecondary nondegree award,3,793460.0,44720.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-9093,High school diploma or equivalent,1,72760.0,48990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-9094,Postsecondary nondegree award,3,43070.0,39210.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-9095,High school diploma or equivalent,1,41100.0,40290.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-9096,High school diploma or equivalent,1,114190.0,38990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-9097,Postsecondary nondegree award,3,138880.0,44390.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+31-9099,High school diploma or equivalent,1,103650.0,48760.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-1011,High school diploma or equivalent,1,53390.0,82260.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-1012,High school diploma or equivalent,1,153130.0,110990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-1021,Postsecondary nondegree award,3,93680.0,97030.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-1091,High school diploma or equivalent,1,70310.0,62990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-1099,High school diploma or equivalent,1,20460.0,73320.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-2011,Postsecondary nondegree award,3,332240.0,63890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-2021,Postsecondary nondegree award,3,14050.0,87440.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-2022,High school diploma or equivalent,1,2780.0,61820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-3011,High school diploma or equivalent,1,16910.0,62180.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-3012,High school diploma or equivalent,1,365380.0,62760.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-3021,High school diploma or equivalent,1,110790.0,98770.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-3031,Bachelor's degree,5,6420.0,67990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-3041,High school diploma or equivalent,1,7770.0,51840.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-3051,High school diploma or equivalent,1,666990.0,79320.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-3052,High school diploma or equivalent,1,3000.0,91820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-9011,High school diploma or equivalent,1,11790.0,49240.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-9021,High school diploma or equivalent,1,38700.0,61680.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-9031,High school diploma or equivalent,1,10000.0,46710.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-9032,High school diploma or equivalent,1,1241770.0,42890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-9091,No formal educational credential,0,90180.0,42910.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-9092,No formal educational credential,0,143590.0,34700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-9093,High school diploma or equivalent,1,46340.0,61840.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-9094,High school diploma or equivalent,1,72140.0,35270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+33-9099,High school diploma or equivalent,1,83110.0,48210.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-1011,High school diploma or equivalent,1,182320.0,64720.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-1012,High school diploma or equivalent,1,1187460.0,44900.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-2011,No formal educational credential,0,668230.0,31140.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-2012,No formal educational credential,0,448260.0,37310.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-2013,Postsecondary nondegree award,3,900.0,51290.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-2014,No formal educational credential,0,1452130.0,37730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-2015,No formal educational credential,0,150420.0,35660.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-2019,No formal educational credential,0,23590.0,38000.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-2021,No formal educational credential,0,888770.0,33940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-3011,No formal educational credential,0,745610.0,39880.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-3023,No formal educational credential,0,3780930.0,31350.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-3031,No formal educational credential,0,2302690.0,38360.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-3041,No formal educational credential,0,271780.0,35030.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-9011,No formal educational credential,0,522010.0,34190.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-9021,No formal educational credential,0,471670.0,33220.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-9031,No formal educational credential,0,427150.0,32030.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+35-9099,No formal educational credential,0,89580.0,35990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+37-1011,High school diploma or equivalent,1,174660.0,51170.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+37-1012,High school diploma or equivalent,1,124130.0,59380.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+37-2011,No formal educational credential,0,2199900.0,37460.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+37-2012,No formal educational credential,0,854910.0,36180.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+37-2019,No formal educational credential,0,16370.0,44150.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+37-2021,High school diploma or equivalent,1,96110.0,45800.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+37-3011,No formal educational credential,0,943430.0,40880.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+37-3012,High school diploma or equivalent,1,25200.0,45960.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+37-3013,High school diploma or equivalent,1,47870.0,54970.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+37-3019,No formal educational credential,0,13580.0,47180.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-1013,High school diploma or equivalent,1,25530.0,62600.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-1014,High school diploma or equivalent,1,92830.0,51400.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-1022,High school diploma or equivalent,1,107060.0,50920.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-2011,High school diploma or equivalent,1,20110.0,45780.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-2021,High school diploma or equivalent,1,277300.0,34750.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-3011,High school diploma or equivalent,1,82980.0,40420.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-3012,High school diploma or equivalent,1,7600.0,32570.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-3019,High school diploma or equivalent,1,14920.0,37590.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-3021,No formal educational credential,0,1950.0,50290.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-3031,No formal educational credential,0,119210.0,31770.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-3091,No formal educational credential,0,371590.0,31350.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-3092,High school diploma or equivalent,1,6290.0,65890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-3093,High school diploma or equivalent,1,14960.0,36490.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-3099,High school diploma or equivalent,1,8060.0,36180.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-4011,Associate's degree,4,3420.0,57520.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-4012,High school diploma or equivalent,1,2950.0,44790.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-4021,High school diploma or equivalent,1,30560.0,35900.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-4031,Associate's degree,4,25700.0,56340.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-5011,Postsecondary nondegree award,3,18100.0,47800.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-5012,Postsecondary nondegree award,3,295460.0,43460.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-5091,Postsecondary nondegree award,3,3320.0,75410.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-5092,Postsecondary nondegree award,3,147820.0,36910.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-5093,No formal educational credential,0,8890.0,30830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-5094,Postsecondary nondegree award,3,70240.0,48670.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-6011,High school diploma or equivalent,1,31220.0,36960.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-6012,High school diploma or equivalent,1,44200.0,40770.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-7010,High school diploma or equivalent,1,49010.0,43090.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-9011,High school diploma or equivalent,1,520180.0,33140.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-9031,High school diploma or equivalent,1,303620.0,51360.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-9032,High school diploma or equivalent,1,309640.0,37170.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-9041,High school diploma or equivalent,1,82810.0,41590.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+39-9099,High school diploma or equivalent,1,62390.0,37990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-1011,High school diploma or equivalent,1,1113160.0,52350.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-1012,High school diploma or equivalent,1,219010.0,97870.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-2011,No formal educational credential,0,3148030.0,31810.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-2012,No formal educational credential,0,21930.0,36820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-2021,No formal educational credential,0,398620.0,43700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-2022,No formal educational credential,0,265060.0,42390.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-2031,No formal educational credential,0,3800250.0,37150.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-3011,High school diploma or equivalent,1,97470.0,76350.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-3021,High school diploma or equivalent,1,469480.0,81510.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-3031,Bachelor's degree,5,472300.0,110400.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-3041,High school diploma or equivalent,1,59150.0,52690.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-3091,High school diploma or equivalent,1,1189330.0,81260.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-4011,Bachelor's degree,5,293930.0,114520.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-4012,High school diploma or equivalent,1,1266860.0,81470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-9011,No formal educational credential,0,64770.0,43730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-9012,No formal educational credential,0,5350.0,81540.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-9021,High school diploma or equivalent,1,49590.0,91660.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-9022,High school diploma or equivalent,1,190600.0,70970.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-9031,Bachelor's degree,5,56690.0,130410.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-9041,No formal educational credential,0,66430.0,36340.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-9091,No formal educational credential,0,4590.0,39890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+41-9099,High school diploma or equivalent,1,99070.0,57030.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-1011,High school diploma or equivalent,1,1495580.0,71560.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-2011,High school diploma or equivalent,1,35730.0,42130.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-2021,High school diploma or equivalent,1,3950.0,42880.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-2099,High school diploma or equivalent,1,1390.0,55890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-3011,High school diploma or equivalent,1,165020.0,48370.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-3021,High school diploma or equivalent,1,417500.0,49490.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-3031,"Some college, no degree",2,1455770.0,52020.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-3041,High school diploma or equivalent,1,13490.0,38600.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-3051,High school diploma or equivalent,1,156950.0,56870.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-3061,High school diploma or equivalent,1,59900.0,50430.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-3071,High school diploma or equivalent,1,339340.0,40940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-3099,High school diploma or equivalent,1,37030.0,55330.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4011,High school diploma or equivalent,1,40090.0,67680.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4021,High school diploma or equivalent,1,6260.0,46610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4031,High school diploma or equivalent,1,170010.0,51200.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4041,High school diploma or equivalent,1,11960.0,51270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4051,High school diploma or equivalent,1,2725930.0,45380.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4061,High school diploma or equivalent,1,156260.0,53970.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4071,High school diploma or equivalent,1,78980.0,43700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4081,High school diploma or equivalent,1,261430.0,34740.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4111,High school diploma or equivalent,1,157310.0,45400.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4121,High school diploma or equivalent,1,80070.0,37910.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4131,High school diploma or equivalent,1,173100.0,51050.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4141,High school diploma or equivalent,1,38030.0,47610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4151,"Some college, no degree",2,83420.0,46270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4161,Associate's degree,4,92580.0,50950.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4171,High school diploma or equivalent,1,964530.0,38480.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4181,High school diploma or equivalent,1,127440.0,47720.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-4199,High school diploma or equivalent,1,143910.0,50200.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-5011,High school diploma or equivalent,1,97800.0,55420.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-5021,High school diploma or equivalent,1,71920.0,40060.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-5031,High school diploma or equivalent,1,101140.0,54800.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-5032,High school diploma or equivalent,1,211000.0,53150.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-5041,High school diploma or equivalent,1,19620.0,55810.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-5051,No formal educational credential,0,78060.0,61070.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-5052,No formal educational credential,0,336040.0,59880.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-5053,No formal educational credential,0,111930.0,58310.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-5061,High school diploma or equivalent,1,385000.0,60420.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-5071,High school diploma or equivalent,1,857630.0,44890.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-5111,High school diploma or equivalent,1,49720.0,46660.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-6011,High school diploma or equivalent,1,472770.0,77060.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-6012,High school diploma or equivalent,1,154540.0,60320.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-6013,High school diploma or equivalent,1,830760.0,45580.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-6014,High school diploma or equivalent,1,1737820.0,47640.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-9021,High school diploma or equivalent,1,135280.0,42070.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-9022,High school diploma or equivalent,1,36030.0,49730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-9031,Associate's degree,4,4000.0,60250.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-9041,High school diploma or equivalent,1,229070.0,51980.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-9051,High school diploma or equivalent,1,62730.0,40200.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-9061,High school diploma or equivalent,1,2510550.0,45470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-9071,High school diploma or equivalent,1,24740.0,41620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-9081,Bachelor's degree,5,5160.0,52730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-9111,Bachelor's degree,5,5900.0,55470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+43-9199,High school diploma or equivalent,1,195890.0,48700.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-1011,High school diploma or equivalent,1,29530.0,63360.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-2011,Bachelor's degree,5,12090.0,55650.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-2021,High school diploma or equivalent,1,1730.0,56150.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-2041,No formal educational credential,0,26870.0,36080.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-2091,No formal educational credential,0,30940.0,43920.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-2092,No formal educational credential,0,261690.0,37850.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-2093,No formal educational credential,0,35420.0,38580.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-2099,No formal educational credential,0,4980.0,45780.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-3031,No formal educational credential,0,,,,False
+45-4011,High school diploma or equivalent,1,5630.0,42830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-4021,High school diploma or equivalent,1,4110.0,59120.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-4022,High school diploma or equivalent,1,22520.0,52020.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-4023,High school diploma or equivalent,1,3310.0,48130.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+45-4029,High school diploma or equivalent,1,2160.0,53820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-1011,High school diploma or equivalent,1,806080.0,84500.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2011,High school diploma or equivalent,1,10170.0,76900.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2021,High school diploma or equivalent,1,53520.0,65390.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2022,High school diploma or equivalent,1,8750.0,57220.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2031,High school diploma or equivalent,1,697740.0,64040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2041,No formal educational credential,0,14980.0,55860.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2042,No formal educational credential,0,24850.0,60550.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2043,No formal educational credential,0,4140.0,50880.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2044,No formal educational credential,0,38740.0,57590.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2051,No formal educational credential,0,205230.0,59360.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2053,High school diploma or equivalent,1,1450.0,62330.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2061,No formal educational credential,0,1057660.0,51260.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2071,High school diploma or equivalent,1,45680.0,58660.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2072,High school diploma or equivalent,1,3040.0,79000.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2073,High school diploma or equivalent,1,469270.0,65180.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2081,No formal educational credential,0,82900.0,62810.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2082,No formal educational credential,0,12500.0,70390.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2111,High school diploma or equivalent,1,742580.0,69630.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2121,High school diploma or equivalent,1,57000.0,60260.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2131,No formal educational credential,0,38610.0,53440.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2132,High school diploma or equivalent,1,25640.0,63540.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2141,No formal educational credential,0,224180.0,53710.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2142,No formal educational credential,0,1520.0,51900.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2151,No formal educational credential,0,33580.0,54270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2152,High school diploma or equivalent,1,455940.0,69940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2161,No formal educational credential,0,20880.0,61000.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2171,High school diploma or equivalent,1,14140.0,62640.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2181,No formal educational credential,0,136740.0,57090.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2211,High school diploma or equivalent,1,117470.0,66110.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2221,High school diploma or equivalent,1,64720.0,69270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-2231,High school diploma or equivalent,1,28280.0,57380.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-3011,No formal educational credential,0,15660.0,49730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-3012,No formal educational credential,0,24610.0,42080.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-3013,High school diploma or equivalent,1,64440.0,42900.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-3014,No formal educational credential,0,7220.0,40880.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-3015,High school diploma or equivalent,1,43640.0,41720.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-3016,No formal educational credential,0,5170.0,42070.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-3019,No formal educational credential,0,25510.0,44040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-4011,High school diploma or equivalent,1,137210.0,76430.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-4021,High school diploma or equivalent,1,23340.0,104860.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-4031,No formal educational credential,0,22640.0,50550.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-4041,High school diploma or equivalent,1,50570.0,55740.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-4051,High school diploma or equivalent,1,151750.0,51410.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-4061,High school diploma or equivalent,1,16480.0,68270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-4071,High school diploma or equivalent,1,29050.0,52730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-4090,High school diploma or equivalent,1,33530.0,52910.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5011,No formal educational credential,0,11040.0,62490.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5012,No formal educational credential,0,13090.0,70080.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5013,No formal educational credential,0,44120.0,61530.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5022,High school diploma or equivalent,1,34210.0,57860.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5023,High school diploma or equivalent,1,17410.0,63260.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5032,High school diploma or equivalent,1,5680.0,66840.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5041,No formal educational credential,0,14340.0,63920.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5043,High school diploma or equivalent,1,2230.0,74760.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5044,No formal educational credential,0,6130.0,68470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5049,No formal educational credential,0,3480.0,67830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5051,No formal educational credential,0,3080.0,50540.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5071,No formal educational credential,0,45330.0,49060.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5081,High school diploma or equivalent,1,6720.0,50330.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+47-5099,High school diploma or equivalent,1,6070.0,54780.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-1011,High school diploma or equivalent,1,600680.0,82930.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-2011,"Some college, no degree",2,73010.0,49820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-2021,Associate's degree,4,11400.0,69180.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-2022,Postsecondary nondegree award,3,153890.0,66650.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-2091,Postsecondary nondegree award,3,20900.0,82350.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-2092,High school diploma or equivalent,1,16570.0,56820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-2093,Postsecondary nondegree award,3,7310.0,80980.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-2094,Postsecondary nondegree award,3,59990.0,72950.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-2095,Postsecondary nondegree award,3,23040.0,97460.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-2096,High school diploma or equivalent,1,10140.0,50240.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-2097,Postsecondary nondegree award,3,22170.0,55740.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-2098,High school diploma or equivalent,1,81510.0,60040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3011,Postsecondary nondegree award,3,136390.0,80780.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3021,High school diploma or equivalent,1,155220.0,58830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3022,High school diploma or equivalent,1,18940.0,49580.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3023,Postsecondary nondegree award,3,688840.0,55260.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3031,High school diploma or equivalent,1,287230.0,62480.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3041,High school diploma or equivalent,1,36880.0,55290.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3042,High school diploma or equivalent,1,180270.0,67580.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3043,High school diploma or equivalent,1,18300.0,67610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3051,High school diploma or equivalent,1,24250.0,56450.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3052,Postsecondary nondegree award,3,14010.0,49650.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3053,High school diploma or equivalent,1,34240.0,48200.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3091,High school diploma or equivalent,1,12590.0,41550.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3092,High school diploma or equivalent,1,18710.0,55380.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-3093,High school diploma or equivalent,1,106620.0,39140.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9011,High school diploma or equivalent,1,27970.0,54110.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9012,High school diploma or equivalent,1,46920.0,75970.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9021,Postsecondary nondegree award,3,396870.0,62690.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9031,High school diploma or equivalent,1,31940.0,53580.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9041,High school diploma or equivalent,1,421940.0,67160.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9043,High school diploma or equivalent,1,56540.0,61820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9044,High school diploma or equivalent,1,40660.0,68640.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9045,High school diploma or equivalent,1,1100.0,61480.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9051,High school diploma or equivalent,1,123680.0,90110.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9052,High school diploma or equivalent,1,98360.0,72440.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9061,High school diploma or equivalent,1,2010.0,53420.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9062,Associate's degree,4,60830.0,66810.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9063,High school diploma or equivalent,1,5730.0,49020.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9064,High school diploma or equivalent,1,1300.0,62450.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9069,High school diploma or equivalent,1,9680.0,70420.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9071,High school diploma or equivalent,1,1531700.0,52430.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9081,Postsecondary nondegree award,3,11220.0,67580.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9091,High school diploma or equivalent,1,28260.0,48530.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9092,Postsecondary nondegree award,3,3430.0,78110.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9094,High school diploma or equivalent,1,15550.0,55200.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9095,High school diploma or equivalent,1,2610.0,42620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9096,High school diploma or equivalent,1,24190.0,66600.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9097,High school diploma or equivalent,1,8210.0,84940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9098,High school diploma or equivalent,1,97540.0,40750.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+49-9099,High school diploma or equivalent,1,183690.0,53270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-1011,High school diploma or equivalent,1,685140.0,74540.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-2011,High school diploma or equivalent,1,32890.0,66510.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-2021,High school diploma or equivalent,1,12170.0,48940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-2028,High school diploma or equivalent,1,261140.0,45930.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-2031,High school diploma or equivalent,1,38420.0,56040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-2041,High school diploma or equivalent,1,53380.0,52740.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-2051,High school diploma or equivalent,1,18520.0,47320.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-2061,High school diploma or equivalent,1,230.0,42410.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-2090,High school diploma or equivalent,1,1457800.0,44860.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-3011,No formal educational credential,0,231890.0,37670.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-3021,No formal educational credential,0,140040.0,41300.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-3022,No formal educational credential,0,141090.0,38640.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-3023,No formal educational credential,0,67500.0,40710.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-3091,No formal educational credential,0,19500.0,44140.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-3092,High school diploma or equivalent,1,171660.0,42830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-3093,High school diploma or equivalent,1,27660.0,41930.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-3099,No formal educational credential,0,57920.0,39260.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4021,High school diploma or equivalent,1,65700.0,48170.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4022,High school diploma or equivalent,1,8760.0,50900.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4023,High school diploma or equivalent,1,22350.0,50940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4031,High school diploma or equivalent,1,174430.0,47060.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4032,High school diploma or equivalent,1,5310.0,50330.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4033,High school diploma or equivalent,1,70110.0,46600.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4034,High school diploma or equivalent,1,18970.0,50190.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4035,High school diploma or equivalent,1,13810.0,52940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4041,High school diploma or equivalent,1,298790.0,57390.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4051,High school diploma or equivalent,1,20330.0,57290.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4052,High school diploma or equivalent,1,5830.0,51320.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4061,High school diploma or equivalent,1,3230.0,65840.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4062,High school diploma or equivalent,1,1570.0,57930.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4071,High school diploma or equivalent,1,12720.0,46910.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4072,High school diploma or equivalent,1,154820.0,44130.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4081,High school diploma or equivalent,1,129850.0,48590.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4111,Postsecondary nondegree award,3,55130.0,65100.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4121,High school diploma or equivalent,1,424040.0,55100.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4122,High school diploma or equivalent,1,36290.0,49270.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4191,High school diploma or equivalent,1,14590.0,49030.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4192,High school diploma or equivalent,1,5610.0,65770.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4193,High school diploma or equivalent,1,31510.0,43820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4194,High school diploma or equivalent,1,5730.0,51790.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-4199,High school diploma or equivalent,1,20270.0,45850.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-5111,Postsecondary nondegree award,3,23070.0,49130.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-5112,High school diploma or equivalent,1,145110.0,46620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-5113,High school diploma or equivalent,1,36470.0,43040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6011,No formal educational credential,0,195360.0,33990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6021,No formal educational credential,0,26830.0,33370.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6031,No formal educational credential,0,109590.0,36680.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6041,High school diploma or equivalent,1,7640.0,36280.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6042,High school diploma or equivalent,1,3270.0,37230.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6051,No formal educational credential,0,2240.0,34810.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6052,No formal educational credential,0,16290.0,44050.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6061,High school diploma or equivalent,1,5820.0,39000.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6062,High school diploma or equivalent,1,8960.0,38500.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6063,High school diploma or equivalent,1,14530.0,39470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6064,High school diploma or equivalent,1,20600.0,38440.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6091,High school diploma or equivalent,1,14900.0,47420.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6092,High school diploma or equivalent,1,2860.0,71630.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6093,High school diploma or equivalent,1,20990.0,46960.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-6099,High school diploma or equivalent,1,14450.0,40410.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-7011,High school diploma or equivalent,1,79540.0,47460.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-7021,High school diploma or equivalent,1,14230.0,44310.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-7031,High school diploma or equivalent,1,360.0,59780.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-7032,High school diploma or equivalent,1,180.0,57920.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-7041,High school diploma or equivalent,1,43140.0,42390.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-7042,High school diploma or equivalent,1,63350.0,42290.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-7099,High school diploma or equivalent,1,6590.0,43730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-8011,High school diploma or equivalent,1,5720.0,122830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-8012,High school diploma or equivalent,1,9180.0,109620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-8013,High school diploma or equivalent,1,30720.0,95990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-8021,High school diploma or equivalent,1,30780.0,79710.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-8031,High school diploma or equivalent,1,126750.0,60620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-8091,High school diploma or equivalent,1,17840.0,76290.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-8092,High school diploma or equivalent,1,15910.0,85470.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-8093,High school diploma or equivalent,1,34860.0,90970.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-8099,High school diploma or equivalent,1,15950.0,64490.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9011,High school diploma or equivalent,1,127410.0,59800.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9012,High school diploma or equivalent,1,54200.0,53830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9021,High school diploma or equivalent,1,28550.0,49400.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9022,No formal educational credential,0,11850.0,43550.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9023,High school diploma or equivalent,1,100840.0,49990.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9031,No formal educational credential,0,7070.0,41960.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9032,High school diploma or equivalent,1,47540.0,46420.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9041,High school diploma or equivalent,1,57310.0,47040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9051,High school diploma or equivalent,1,16160.0,49250.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9061,High school diploma or equivalent,1,591180.0,51670.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9071,High school diploma or equivalent,1,23420.0,55030.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9081,High school diploma or equivalent,1,33920.0,54060.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9082,High school diploma or equivalent,1,11490.0,51410.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9083,High school diploma or equivalent,1,18740.0,41760.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9111,High school diploma or equivalent,1,383860.0,43630.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9123,No formal educational credential,0,8470.0,44130.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9124,High school diploma or equivalent,1,159500.0,51610.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9141,High school diploma or equivalent,1,32150.0,59640.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9151,High school diploma or equivalent,1,5550.0,46050.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9161,High school diploma or equivalent,1,176950.0,52900.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9162,Postsecondary nondegree award,3,28230.0,69880.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9191,High school diploma or equivalent,1,12170.0,45670.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9192,High school diploma or equivalent,1,13890.0,43380.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9193,High school diploma or equivalent,1,6590.0,44290.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9194,High school diploma or equivalent,1,8390.0,43280.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9195,High school diploma or equivalent,1,34750.0,46730.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9196,High school diploma or equivalent,1,96950.0,51750.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9197,High school diploma or equivalent,1,20970.0,56230.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9198,High school diploma or equivalent,1,167490.0,40080.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+51-9199,High school diploma or equivalent,1,277060.0,42940.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-1041,High school diploma or equivalent,1,10160.0,66190.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-1047,High school diploma or equivalent,1,605510.0,65670.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-2011,Bachelor's degree,5,99300.0,280570.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-2012,Postsecondary nondegree award,3,51830.0,142960.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-2021,Associate's degree,4,22400.0,142740.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-2022,High school diploma or equivalent,1,16640.0,67120.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-2031,High school diploma or equivalent,1,130110.0,78950.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-3011,High school diploma or equivalent,1,12080.0,35550.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-3031,High school diploma or equivalent,1,417420.0,39670.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-3032,Postsecondary nondegree award,3,2070480.0,58400.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-3033,High school diploma or equivalent,1,994410.0,47950.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-3051,High school diploma or equivalent,1,387920.0,46660.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-3052,High school diploma or equivalent,1,148980.0,58390.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-3053,No formal educational credential,0,229630.0,39070.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-3054,No formal educational credential,0,17510.0,39310.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-3099,No formal educational credential,0,50330.0,40980.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-4011,High school diploma or equivalent,1,31990.0,81540.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-4013,High school diploma or equivalent,1,3300.0,60810.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-4022,High school diploma or equivalent,1,12460.0,63170.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-4031,High school diploma or equivalent,1,42710.0,75490.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-4041,High school diploma or equivalent,1,9200.0,75620.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-4099,High school diploma or equivalent,1,1520.0,53500.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-5011,No formal educational credential,0,31360.0,55320.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-5021,Postsecondary nondegree award,3,35390.0,97660.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-5022,Postsecondary nondegree award,3,2380.0,55370.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-5031,Postsecondary nondegree award,3,8580.0,105600.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-6011,High school diploma or equivalent,1,2720.0,56520.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-6021,No formal educational credential,0,134650.0,34190.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-6031,No formal educational credential,0,98270.0,35800.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-6032,High school diploma or equivalent,1,27310.0,43630.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-6041,High school diploma or equivalent,1,7580.0,61310.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-6051,High school diploma or equivalent,1,23320.0,86490.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-6061,High school diploma or equivalent,1,25340.0,38480.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-6099,High school diploma or equivalent,1,10960.0,45040.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7011,No formal educational credential,0,26060.0,44800.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7021,High school diploma or equivalent,1,42000.0,71560.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7031,High school diploma or equivalent,1,1030.0,55820.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7041,No formal educational credential,0,2480.0,64070.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7051,No formal educational credential,0,805770.0,47830.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7061,No formal educational credential,0,373960.0,36290.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7062,No formal educational credential,0,2982530.0,41420.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7063,No formal educational credential,0,46690.0,42840.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7064,No formal educational credential,0,601440.0,36600.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7065,No formal educational credential,0,2779530.0,38910.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7071,High school diploma or equivalent,1,5110.0,71750.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7072,High school diploma or equivalent,1,12600.0,61950.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7073,High school diploma or equivalent,1,17350.0,70070.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7081,No formal educational credential,0,139180.0,51210.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7121,No formal educational credential,0,10920.0,60010.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
+53-7199,No formal educational credential,0,25190.0,46650.0,OEWS_annual_mean_2024_all_ownership_cross_industry,True
